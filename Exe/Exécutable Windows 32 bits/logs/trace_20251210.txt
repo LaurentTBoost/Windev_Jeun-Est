@@ -1,0 +1,74 @@
+20251210	11321260 : GetSoldeBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251210	11321260 : Appel Jeun'Est GetSoldesBeneficiaire : 
+1073
+WUDCKKS8J3
+2429
+4FB02FB8-DB57-4C22-8B7A-D2F7F07F854D
+jbV2ruJPdXFFklbe96toMfIo7updLnwqKYrhBO2/mNxngXY8r0sr0IeiulmK/jP2
+20251210	11321260 : token créé Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSU5FR1JPVVAiLCJhdWQiOiJkaWFsb2d1cCIsImV4cCI6IjE3NjUzNjI3MzIiLCJzaWduaW5nQ3JlZGVudGlhbHMiOiJVRDE0dFhyU1k3NlNzZkgxMGs3OVBkMjg4ZlVwdEpydkJ4OUgifQ.webr0l_sQNpbwNhbVtxlpL-mYLGvjARS07nYJKL6SX0
+20251210	11321542 : Réponse Jeun'Est GetSoldesBeneficiaire : 
+TEST
+BENEFICIAIRE TEST
+0
+400
+0
+C6562B6B0D
+20251210	11321542 : DebitBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251210	11321827 : EPASS Code erreur brut: 40066
+20251210	11321827 : EPASS Erreur complète: 'Carte non valide (Code :  'EXTCHEQ009') [HTTP: 40066]' - ErreurInfo(errComplet): Appel WL :
+Traitement de 'Méthode DebitBeneficiaire' (CEPassJeune1.DebitBeneficiaire), ligne 36
+
+Que s'est-il passé ?
+Le service a renvoyé l'erreur suivante : 
+Raison : Le montant de la transaction dépasse le quota autorisé.
+Code : 'EXTCHEQ009'
+
+Code erreur : 40066
+Niveau : erreur non fatale
+
+Module : wd290xml.dll (01A290089j - 29.0.269.0)
+Informations supplémentaires :
+EIT_PILEWL :
+Méthode DebitBeneficiaire (CEPassJeune1.DebitBeneficiaire), ligne 36
+Clic sur BTN_JEUNEST (FEN_Accueil.BTN_JEUNEST), ligne 7
+EIT_DATEHEURE : 10/12/2025 11:32:18
+EIT_TYPE_WDFILE : <4>
+EIT_IDCODE : <458752>
+20251210	11321827 : EPASSJEUNE => ERREUR DebitBeneficiaire : WUDCKKS8J3 ; 20251210113211 Carte non valide (Code :  'EXTCHEQ009') [HTTP: 40066]
+20251210	16085091 : GetSoldeBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251210	16085091 : Appel Jeun'Est GetSoldesBeneficiaire : 
+1073
+WUDCKKS8J3
+2429
+4FB02FB8-DB57-4C22-8B7A-D2F7F07F854D
+2z6dzu4Lu7QSRVIb5qXKlxVH71QzwfDCzLVMmsJTOP9DPT/F+QskkzfZlldEa0WD
+20251210	16085091 : token créé Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSU5FR1JPVVAiLCJhdWQiOiJkaWFsb2d1cCIsImV4cCI6IjE3NjUzNzkzMzAiLCJzaWduaW5nQ3JlZGVudGlhbHMiOiJVRDE0dFhyU1k3NlNzZkgxMGs3OVBkMjg4ZlVwdEpydkJ4OUgifQ.b2aCtj9oovDndTEMIHs5WwCGI02oFjzgcwR3XknYuEM
+20251210	16085418 : Réponse Jeun'Est GetSoldesBeneficiaire : 
+TEST
+BENEFICIAIRE TEST
+0
+400
+0
+C6562B6B0D
+20251210	16091918 : DebitBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251210	16114911 : EPASS Code erreur brut: 40066
+20251210	16114911 : EPASS Erreur complète: 'Carte non valide (Code :  'EXTCHEQ009') [HTTP: 40066]' - ErreurInfo(errComplet): Appel WL :
+Traitement de 'Méthode DebitBeneficiaire' (CEPassJeune1.DebitBeneficiaire), ligne 36
+
+Que s'est-il passé ?
+Le service a renvoyé l'erreur suivante : 
+Raison : Le montant de la transaction dépasse le quota autorisé.
+Code : 'EXTCHEQ009'
+
+Code erreur : 40066
+Niveau : erreur non fatale
+
+Module : wd290xml.dll (01A290089j - 29.0.269.0)
+Informations supplémentaires :
+EIT_PILEWL :
+Méthode DebitBeneficiaire (CEPassJeune1.DebitBeneficiaire), ligne 36
+Clic sur BTN_JEUNEST (FEN_Accueil.BTN_JEUNEST), ligne 7
+EIT_DATEHEURE : 10/12/2025 16:11:36
+EIT_TYPE_WDFILE : <4>
+EIT_IDCODE : <458752>
+20251210	16114911 : EPASSJEUNE => ERREUR DebitBeneficiaire : WUDCKKS8J3 ; 20251210160849 Carte non valide (Code :  'EXTCHEQ009') [HTTP: 40066]

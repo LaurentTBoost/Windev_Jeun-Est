@@ -1,0 +1,1800 @@
+20251230	09104905 : Test Jeun'Est : GetSoldeBeneficiaire
+20251230	09115498 : EPASS Code erreur brut: 40066
+20251230	09115498 : EPASS Erreur complète: ' Votre identifiant ou mot de passe est incorrect. (Code :  'EXTCHEQ014') [HTTP: 40066]' - ErreurInfo(errComplet): Appel WL :
+Traitement de 'Méthode GetAuthentification' (CEPassJeune1.GetAuthentification), ligne 25
+
+Que s'est-il passé ?
+Le service a renvoyé l'erreur suivante : 
+Raison : Votre identifiant ou mot de passe est incorrect.
+Code : 'EXTCHEQ014'
+
+Code erreur : 40066
+Niveau : erreur non fatale
+
+Module : wd290xml.dll (01A290089j - 29.0.269.0)
+Informations supplémentaires :
+EIT_PILEWL :
+Méthode GetAuthentification (CEPassJeune1.GetAuthentification), ligne 25
+Méthode GetSoldeBeneficiaire (CEPassJeune1.GetSoldeBeneficiaire), ligne 8
+Clic sur BTN_JEUNEST (FEN_Accueil.BTN_JEUNEST), ligne 4
+EIT_DATEHEURE : 30/12/2025 09:11:21
+EIT_TYPE_WDFILE : <4>
+EIT_IDCODE : <458752>
+20251230	09115979 : GetSoldeBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09115979 : Appel Jeun'Est GetSoldesBeneficiaire : 
+NumSite : 1073
+NumCarte : WUDCKKS8J3
+NumPartenaire : 2429
+NumArticle :4FB02FB8-DB57-4C22-8B7A-D2F7F07F854D
+TokenID : 
+20251230	09115979 : Token créé Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSU5FR1JPVVAiLCJhdWQiOiJkaWFsb2d1cCIsImV4cCI6IjE3NjcwODIzMTkiLCJzaWduaW5nQ3JlZGVudGlhbHMiOiJVRDE0dFhyU1k3NlNzZkgxMGs3OVBkMjg4ZlVwdEpydkJ4OUgifQ.TQzwXuduWawF00e74COjT2HuB0AjeyWIZmnQ-QmAPgw
+20251230	09120302 : EPASS Code erreur brut: 40066
+20251230	09120302 : EPASS Erreur complète: ' L'authentification du partenaire est incorrecte. (Code :  'EXTCHEQ074') [HTTP: 40066]' - ErreurInfo(errComplet): Appel WL :
+Traitement de 'Méthode GetSoldeBeneficiaire' (CEPassJeune1.GetSoldeBeneficiaire), ligne 40
+
+Que s'est-il passé ?
+Le service a renvoyé l'erreur suivante : 
+Raison : L'authentification du partenaire est incorrecte.
+Code : 'EXTCHEQ074'
+
+Code erreur : 40066
+Niveau : erreur non fatale
+
+Module : wd290xml.dll (01A290089j - 29.0.269.0)
+Informations supplémentaires :
+EIT_PILEWL :
+Méthode GetSoldeBeneficiaire (CEPassJeune1.GetSoldeBeneficiaire), ligne 40
+Clic sur BTN_JEUNEST (FEN_Accueil.BTN_JEUNEST), ligne 4
+EIT_DATEHEURE : 30/12/2025 09:12:03
+EIT_TYPE_WDFILE : <4>
+EIT_IDCODE : <458752>
+20251230	09143647 : Test Jeun'Est : GetSoldeBeneficiaire
+20251230	09161301 : GetSoldeBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09161301 : Appel Jeun'Est GetSoldesBeneficiaire : 
+NumSite : 1073
+NumCarte : WUDCKKS8J3
+NumPartenaire : 2429
+NumArticle :4FB02FB8-DB57-4C22-8B7A-D2F7F07F854D
+TokenID : gjYwc+9uihiWs9sOkImIf5bSH6SJR4mV6sVXQyu3UBMvIL07Rkgviz77DMASIo5y
+20251230	09161301 : Token créé Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSU5FR1JPVVAiLCJhdWQiOiJkaWFsb2d1cCIsImV4cCI6IjE3NjcwODI1NzMiLCJzaWduaW5nQ3JlZGVudGlhbHMiOiJVRDE0dFhyU1k3NlNzZkgxMGs3OVBkMjg4ZlVwdEpydkJ4OUgifQ.h1CvD2_ovnUGOsKGEahDdcPoMMqtLZaQ7bteHY5ebJs
+20251230	09161740 : Réponse Jeun'Est GetSoldesBeneficiaire : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+Num PM : 0
+Solde : 400
+Montant dernière transaction : 0
+Numéro de dossier : C6562B6B0D
+20251230	09161740 : Test Jeun'Est : GetSoldeBeneficiaire = OK
+20251230	09161740 : Test Jeun'Est : DebitBeneficiaire
+20251230	09161792 : DebitBeneficiaire : Début
+20251230	09161792 : DebitBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09162249 : EPASSJEUNE => DebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09162250 : Test Jeun'Est : DebitBeneficiaire = OK
+20251230	09162250 : Test Jeun'Est : annuleDebit
+20251230	09162303 : 
+annuleDebit : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09162743 : Infos retournées lors de l'annulation : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+NumPM : 0
+Solde : 784800
+Montant dernière transaction : 400
+Numéro de dossier : C6562B6B0D
+20251230	09162743 : EPASSJEUNE => AnnuleDebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09162743 : Test Jeun'Est : annuleDebit = OK
+20251230	09162743 : Test Jeun'Est n° 1
+20251230	09162798 : Test Jeun'Est : GetSoldeBeneficiaire
+20251230	09162798 : GetSoldeBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09162798 : Appel Jeun'Est GetSoldesBeneficiaire : 
+NumSite : 1073
+NumCarte : WUDCKKS8J3
+NumPartenaire : 2429
+NumArticle :4FB02FB8-DB57-4C22-8B7A-D2F7F07F854D
+TokenID : gjYwc+9uihiWs9sOkImIf5bSH6SJR4mV6sVXQyu3UBMvIL07Rkgviz77DMASIo5y
+20251230	09162798 : Token créé Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSU5FR1JPVVAiLCJhdWQiOiJkaWFsb2d1cCIsImV4cCI6IjE3NjcwODI1ODciLCJzaWduaW5nQ3JlZGVudGlhbHMiOiJVRDE0dFhyU1k3NlNzZkgxMGs3OVBkMjg4ZlVwdEpydkJ4OUgifQ.1NG74wp-nuFI9RfXM2_G1MEyhOodFvRi3J8WqJ4t_Ks
+20251230	09163097 : Réponse Jeun'Est GetSoldesBeneficiaire : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+Num PM : 0
+Solde : 400
+Montant dernière transaction : 0
+Numéro de dossier : C6562B6B0D
+20251230	09163097 : Test Jeun'Est : GetSoldeBeneficiaire = OK
+20251230	09163097 : Test Jeun'Est : DebitBeneficiaire
+20251230	09163151 : DebitBeneficiaire : Début
+20251230	09163151 : DebitBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09163627 : EPASSJEUNE => DebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09163627 : Test Jeun'Est : DebitBeneficiaire = OK
+20251230	09163627 : Test Jeun'Est : annuleDebit
+20251230	09163680 : 
+annuleDebit : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09164088 : Infos retournées lors de l'annulation : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+NumPM : 0
+Solde : 784800
+Montant dernière transaction : 400
+Numéro de dossier : C6562B6B0D
+20251230	09164088 : EPASSJEUNE => AnnuleDebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09164088 : Test Jeun'Est : annuleDebit = OK
+20251230	09164088 : Test Jeun'Est n° 2
+20251230	09164141 : Test Jeun'Est : GetSoldeBeneficiaire
+20251230	09164141 : GetSoldeBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09164141 : Appel Jeun'Est GetSoldesBeneficiaire : 
+NumSite : 1073
+NumCarte : WUDCKKS8J3
+NumPartenaire : 2429
+NumArticle :4FB02FB8-DB57-4C22-8B7A-D2F7F07F854D
+TokenID : gjYwc+9uihiWs9sOkImIf5bSH6SJR4mV6sVXQyu3UBMvIL07Rkgviz77DMASIo5y
+20251230	09164141 : Token créé Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSU5FR1JPVVAiLCJhdWQiOiJkaWFsb2d1cCIsImV4cCI6IjE3NjcwODI2MDEiLCJzaWduaW5nQ3JlZGVudGlhbHMiOiJVRDE0dFhyU1k3NlNzZkgxMGs3OVBkMjg4ZlVwdEpydkJ4OUgifQ.Kp3rfORERmsDqX11ZpQ07ory4Cszgx6PHGhYgns-l70
+20251230	09164567 : Réponse Jeun'Est GetSoldesBeneficiaire : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+Num PM : 0
+Solde : 400
+Montant dernière transaction : 0
+Numéro de dossier : C6562B6B0D
+20251230	09164567 : Test Jeun'Est : GetSoldeBeneficiaire = OK
+20251230	09164567 : Test Jeun'Est : DebitBeneficiaire
+20251230	09164621 : DebitBeneficiaire : Début
+20251230	09164621 : DebitBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09165155 : EPASSJEUNE => DebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09165155 : Test Jeun'Est : DebitBeneficiaire = OK
+20251230	09165155 : Test Jeun'Est : annuleDebit
+20251230	09165208 : 
+annuleDebit : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09165647 : Infos retournées lors de l'annulation : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+NumPM : 0
+Solde : 784800
+Montant dernière transaction : 400
+Numéro de dossier : C6562B6B0D
+20251230	09165647 : EPASSJEUNE => AnnuleDebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09165647 : Test Jeun'Est : annuleDebit = OK
+20251230	09165647 : Test Jeun'Est n° 3
+20251230	09165701 : Test Jeun'Est : GetSoldeBeneficiaire
+20251230	09165701 : GetSoldeBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09165701 : Appel Jeun'Est GetSoldesBeneficiaire : 
+NumSite : 1073
+NumCarte : WUDCKKS8J3
+NumPartenaire : 2429
+NumArticle :4FB02FB8-DB57-4C22-8B7A-D2F7F07F854D
+TokenID : gjYwc+9uihiWs9sOkImIf5bSH6SJR4mV6sVXQyu3UBMvIL07Rkgviz77DMASIo5y
+20251230	09165701 : Token créé Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSU5FR1JPVVAiLCJhdWQiOiJkaWFsb2d1cCIsImV4cCI6IjE3NjcwODI2MTciLCJzaWduaW5nQ3JlZGVudGlhbHMiOiJVRDE0dFhyU1k3NlNzZkgxMGs3OVBkMjg4ZlVwdEpydkJ4OUgifQ.W_KQSy6BwMLAYJDD9UpBX97I-Sn166Qy-00RwLS_yiM
+20251230	09170112 : Réponse Jeun'Est GetSoldesBeneficiaire : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+Num PM : 0
+Solde : 400
+Montant dernière transaction : 0
+Numéro de dossier : C6562B6B0D
+20251230	09170112 : Test Jeun'Est : GetSoldeBeneficiaire = OK
+20251230	09170112 : Test Jeun'Est : DebitBeneficiaire
+20251230	09170164 : DebitBeneficiaire : Début
+20251230	09170164 : DebitBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09170611 : EPASSJEUNE => DebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09170611 : Test Jeun'Est : DebitBeneficiaire = OK
+20251230	09170611 : Test Jeun'Est : annuleDebit
+20251230	09170665 : 
+annuleDebit : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09171202 : Infos retournées lors de l'annulation : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+NumPM : 0
+Solde : 784800
+Montant dernière transaction : 400
+Numéro de dossier : C6562B6B0D
+20251230	09171202 : EPASSJEUNE => AnnuleDebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09171202 : Test Jeun'Est : annuleDebit = OK
+20251230	09171202 : Test Jeun'Est n° 4
+20251230	09171255 : Test Jeun'Est : GetSoldeBeneficiaire
+20251230	09171256 : GetSoldeBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09171256 : Appel Jeun'Est GetSoldesBeneficiaire : 
+NumSite : 1073
+NumCarte : WUDCKKS8J3
+NumPartenaire : 2429
+NumArticle :4FB02FB8-DB57-4C22-8B7A-D2F7F07F854D
+TokenID : gjYwc+9uihiWs9sOkImIf5bSH6SJR4mV6sVXQyu3UBMvIL07Rkgviz77DMASIo5y
+20251230	09171256 : Token créé Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSU5FR1JPVVAiLCJhdWQiOiJkaWFsb2d1cCIsImV4cCI6IjE3NjcwODI2MzIiLCJzaWduaW5nQ3JlZGVudGlhbHMiOiJVRDE0dFhyU1k3NlNzZkgxMGs3OVBkMjg4ZlVwdEpydkJ4OUgifQ.1EGipvmODsKHvKTiOVjvofy8KXcKykTbDM9qqXTCczY
+20251230	09171681 : Réponse Jeun'Est GetSoldesBeneficiaire : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+Num PM : 0
+Solde : 400
+Montant dernière transaction : 0
+Numéro de dossier : C6562B6B0D
+20251230	09171681 : Test Jeun'Est : GetSoldeBeneficiaire = OK
+20251230	09171681 : Test Jeun'Est : DebitBeneficiaire
+20251230	09171735 : DebitBeneficiaire : Début
+20251230	09171735 : DebitBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09172060 : EPASSJEUNE => DebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09172060 : Test Jeun'Est : DebitBeneficiaire = OK
+20251230	09172060 : Test Jeun'Est : annuleDebit
+20251230	09172112 : 
+annuleDebit : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09172507 : Infos retournées lors de l'annulation : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+NumPM : 0
+Solde : 784800
+Montant dernière transaction : 400
+Numéro de dossier : C6562B6B0D
+20251230	09172507 : EPASSJEUNE => AnnuleDebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09172507 : Test Jeun'Est : annuleDebit = OK
+20251230	09172507 : Test Jeun'Est n° 5
+20251230	09172559 : Test Jeun'Est : GetSoldeBeneficiaire
+20251230	09172559 : GetSoldeBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09172559 : Appel Jeun'Est GetSoldesBeneficiaire : 
+NumSite : 1073
+NumCarte : WUDCKKS8J3
+NumPartenaire : 2429
+NumArticle :4FB02FB8-DB57-4C22-8B7A-D2F7F07F854D
+TokenID : gjYwc+9uihiWs9sOkImIf5bSH6SJR4mV6sVXQyu3UBMvIL07Rkgviz77DMASIo5y
+20251230	09172559 : Token créé Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSU5FR1JPVVAiLCJhdWQiOiJkaWFsb2d1cCIsImV4cCI6IjE3NjcwODI2NDUiLCJzaWduaW5nQ3JlZGVudGlhbHMiOiJVRDE0dFhyU1k3NlNzZkgxMGs3OVBkMjg4ZlVwdEpydkJ4OUgifQ.HpVV6Yp4aNoh0Phf34DYwvm1XpYx_xFgtGdFNUDAsBE
+20251230	09172985 : Réponse Jeun'Est GetSoldesBeneficiaire : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+Num PM : 0
+Solde : 400
+Montant dernière transaction : 0
+Numéro de dossier : C6562B6B0D
+20251230	09172986 : Test Jeun'Est : GetSoldeBeneficiaire = OK
+20251230	09172986 : Test Jeun'Est : DebitBeneficiaire
+20251230	09173039 : DebitBeneficiaire : Début
+20251230	09173039 : DebitBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09173480 : EPASSJEUNE => DebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09173480 : Test Jeun'Est : DebitBeneficiaire = OK
+20251230	09173480 : Test Jeun'Est : annuleDebit
+20251230	09173533 : 
+annuleDebit : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09173959 : Infos retournées lors de l'annulation : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+NumPM : 0
+Solde : 784800
+Montant dernière transaction : 400
+Numéro de dossier : C6562B6B0D
+20251230	09173959 : EPASSJEUNE => AnnuleDebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09173959 : Test Jeun'Est : annuleDebit = OK
+20251230	09173959 : Test Jeun'Est n° 6
+20251230	09174013 : Test Jeun'Est : GetSoldeBeneficiaire
+20251230	09174013 : GetSoldeBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09174013 : Appel Jeun'Est GetSoldesBeneficiaire : 
+NumSite : 1073
+NumCarte : WUDCKKS8J3
+NumPartenaire : 2429
+NumArticle :4FB02FB8-DB57-4C22-8B7A-D2F7F07F854D
+TokenID : gjYwc+9uihiWs9sOkImIf5bSH6SJR4mV6sVXQyu3UBMvIL07Rkgviz77DMASIo5y
+20251230	09174013 : Token créé Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSU5FR1JPVVAiLCJhdWQiOiJkaWFsb2d1cCIsImV4cCI6IjE3NjcwODI2NjAiLCJzaWduaW5nQ3JlZGVudGlhbHMiOiJVRDE0dFhyU1k3NlNzZkgxMGs3OVBkMjg4ZlVwdEpydkJ4OUgifQ.n2OQ-Fyc9Qy0baH6P7QWMSG5zFtpMwSg2xrl0uSVOV8
+20251230	09174504 : Réponse Jeun'Est GetSoldesBeneficiaire : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+Num PM : 0
+Solde : 400
+Montant dernière transaction : 0
+Numéro de dossier : C6562B6B0D
+20251230	09174504 : Test Jeun'Est : GetSoldeBeneficiaire = OK
+20251230	09174504 : Test Jeun'Est : DebitBeneficiaire
+20251230	09174556 : DebitBeneficiaire : Début
+20251230	09174556 : DebitBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09174891 : EPASSJEUNE => DebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09174891 : Test Jeun'Est : DebitBeneficiaire = OK
+20251230	09174891 : Test Jeun'Est : annuleDebit
+20251230	09174944 : 
+annuleDebit : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09175340 : Infos retournées lors de l'annulation : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+NumPM : 0
+Solde : 784800
+Montant dernière transaction : 400
+Numéro de dossier : C6562B6B0D
+20251230	09175340 : EPASSJEUNE => AnnuleDebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09175340 : Test Jeun'Est : annuleDebit = OK
+20251230	09175340 : Test Jeun'Est n° 7
+20251230	09175394 : Test Jeun'Est : GetSoldeBeneficiaire
+20251230	09175394 : GetSoldeBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09175394 : Appel Jeun'Est GetSoldesBeneficiaire : 
+NumSite : 1073
+NumCarte : WUDCKKS8J3
+NumPartenaire : 2429
+NumArticle :4FB02FB8-DB57-4C22-8B7A-D2F7F07F854D
+TokenID : gjYwc+9uihiWs9sOkImIf5bSH6SJR4mV6sVXQyu3UBMvIL07Rkgviz77DMASIo5y
+20251230	09175394 : Token créé Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSU5FR1JPVVAiLCJhdWQiOiJkaWFsb2d1cCIsImV4cCI6IjE3NjcwODI2NzMiLCJzaWduaW5nQ3JlZGVudGlhbHMiOiJVRDE0dFhyU1k3NlNzZkgxMGs3OVBkMjg4ZlVwdEpydkJ4OUgifQ.kO3bJr_djjb3BvXU8fA3x1RUSauJRI08wnze8d2a-GY
+20251230	09175794 : Réponse Jeun'Est GetSoldesBeneficiaire : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+Num PM : 0
+Solde : 400
+Montant dernière transaction : 0
+Numéro de dossier : C6562B6B0D
+20251230	09175794 : Test Jeun'Est : GetSoldeBeneficiaire = OK
+20251230	09175794 : Test Jeun'Est : DebitBeneficiaire
+20251230	09175848 : DebitBeneficiaire : Début
+20251230	09175848 : DebitBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09180177 : EPASSJEUNE => DebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09180177 : Test Jeun'Est : DebitBeneficiaire = OK
+20251230	09180177 : Test Jeun'Est : annuleDebit
+20251230	09180230 : 
+annuleDebit : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09180521 : Infos retournées lors de l'annulation : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+NumPM : 0
+Solde : 784800
+Montant dernière transaction : 400
+Numéro de dossier : C6562B6B0D
+20251230	09180521 : EPASSJEUNE => AnnuleDebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09180521 : Test Jeun'Est : annuleDebit = OK
+20251230	09180521 : Test Jeun'Est n° 8
+20251230	09180574 : Test Jeun'Est : GetSoldeBeneficiaire
+20251230	09180574 : GetSoldeBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09180574 : Appel Jeun'Est GetSoldesBeneficiaire : 
+NumSite : 1073
+NumCarte : WUDCKKS8J3
+NumPartenaire : 2429
+NumArticle :4FB02FB8-DB57-4C22-8B7A-D2F7F07F854D
+TokenID : gjYwc+9uihiWs9sOkImIf5bSH6SJR4mV6sVXQyu3UBMvIL07Rkgviz77DMASIo5y
+20251230	09180574 : Token créé Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSU5FR1JPVVAiLCJhdWQiOiJkaWFsb2d1cCIsImV4cCI6IjE3NjcwODI2ODUiLCJzaWduaW5nQ3JlZGVudGlhbHMiOiJVRDE0dFhyU1k3NlNzZkgxMGs3OVBkMjg4ZlVwdEpydkJ4OUgifQ._E9xyiZxdpUk9-BwUmt0AOiyKYTTTq8f_zzWZxKB9ew
+20251230	09181033 : Réponse Jeun'Est GetSoldesBeneficiaire : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+Num PM : 0
+Solde : 400
+Montant dernière transaction : 0
+Numéro de dossier : C6562B6B0D
+20251230	09181033 : Test Jeun'Est : GetSoldeBeneficiaire = OK
+20251230	09181033 : Test Jeun'Est : DebitBeneficiaire
+20251230	09181086 : DebitBeneficiaire : Début
+20251230	09181086 : DebitBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09181522 : EPASSJEUNE => DebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09181523 : Test Jeun'Est : DebitBeneficiaire = OK
+20251230	09181523 : Test Jeun'Est : annuleDebit
+20251230	09181574 : 
+annuleDebit : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09181904 : Infos retournées lors de l'annulation : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+NumPM : 0
+Solde : 784800
+Montant dernière transaction : 400
+Numéro de dossier : C6562B6B0D
+20251230	09181904 : EPASSJEUNE => AnnuleDebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09181904 : Test Jeun'Est : annuleDebit = OK
+20251230	09181905 : Test Jeun'Est n° 9
+20251230	09181956 : Test Jeun'Est : GetSoldeBeneficiaire
+20251230	09181956 : GetSoldeBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09181956 : Appel Jeun'Est GetSoldesBeneficiaire : 
+NumSite : 1073
+NumCarte : WUDCKKS8J3
+NumPartenaire : 2429
+NumArticle :4FB02FB8-DB57-4C22-8B7A-D2F7F07F854D
+TokenID : gjYwc+9uihiWs9sOkImIf5bSH6SJR4mV6sVXQyu3UBMvIL07Rkgviz77DMASIo5y
+20251230	09181956 : Token créé Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSU5FR1JPVVAiLCJhdWQiOiJkaWFsb2d1cCIsImV4cCI6IjE3NjcwODI2OTkiLCJzaWduaW5nQ3JlZGVudGlhbHMiOiJVRDE0dFhyU1k3NlNzZkgxMGs3OVBkMjg4ZlVwdEpydkJ4OUgifQ.fM2gMNPURvd-PvstGIbCxB98RokDP-kE4vcRGsmKg7A
+20251230	09182240 : Réponse Jeun'Est GetSoldesBeneficiaire : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+Num PM : 0
+Solde : 400
+Montant dernière transaction : 0
+Numéro de dossier : C6562B6B0D
+20251230	09182240 : Test Jeun'Est : GetSoldeBeneficiaire = OK
+20251230	09182240 : Test Jeun'Est : DebitBeneficiaire
+20251230	09182292 : DebitBeneficiaire : Début
+20251230	09182292 : DebitBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09182610 : EPASSJEUNE => DebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09182610 : Test Jeun'Est : DebitBeneficiaire = OK
+20251230	09182610 : Test Jeun'Est : annuleDebit
+20251230	09182662 : 
+annuleDebit : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09182953 : Infos retournées lors de l'annulation : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+NumPM : 0
+Solde : 784800
+Montant dernière transaction : 400
+Numéro de dossier : C6562B6B0D
+20251230	09182953 : EPASSJEUNE => AnnuleDebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09182953 : Test Jeun'Est : annuleDebit = OK
+20251230	09182953 : Test Jeun'Est n° 10
+20251230	09183007 : Test Jeun'Est : GetSoldeBeneficiaire
+20251230	09183007 : GetSoldeBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09183007 : Appel Jeun'Est GetSoldesBeneficiaire : 
+NumSite : 1073
+NumCarte : WUDCKKS8J3
+NumPartenaire : 2429
+NumArticle :4FB02FB8-DB57-4C22-8B7A-D2F7F07F854D
+TokenID : gjYwc+9uihiWs9sOkImIf5bSH6SJR4mV6sVXQyu3UBMvIL07Rkgviz77DMASIo5y
+20251230	09183007 : Token créé Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSU5FR1JPVVAiLCJhdWQiOiJkaWFsb2d1cCIsImV4cCI6IjE3NjcwODI3MTAiLCJzaWduaW5nQ3JlZGVudGlhbHMiOiJVRDE0dFhyU1k3NlNzZkgxMGs3OVBkMjg4ZlVwdEpydkJ4OUgifQ.GPsXolpuYoNxlp8hlIDM3SCv5PjnPeMq8uBTbXxGAXo
+20251230	09183312 : Réponse Jeun'Est GetSoldesBeneficiaire : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+Num PM : 0
+Solde : 400
+Montant dernière transaction : 0
+Numéro de dossier : C6562B6B0D
+20251230	09183313 : Test Jeun'Est : GetSoldeBeneficiaire = OK
+20251230	09183313 : Test Jeun'Est : DebitBeneficiaire
+20251230	09183366 : DebitBeneficiaire : Début
+20251230	09183366 : DebitBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09183897 : EPASSJEUNE => DebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09183897 : Test Jeun'Est : DebitBeneficiaire = OK
+20251230	09183897 : Test Jeun'Est : annuleDebit
+20251230	09183950 : 
+annuleDebit : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09184249 : Infos retournées lors de l'annulation : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+NumPM : 0
+Solde : 784800
+Montant dernière transaction : 400
+Numéro de dossier : C6562B6B0D
+20251230	09184249 : EPASSJEUNE => AnnuleDebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09184249 : Test Jeun'Est : annuleDebit = OK
+20251230	09184249 : Test Jeun'Est n° 11
+20251230	09184301 : Test Jeun'Est : GetSoldeBeneficiaire
+20251230	09184301 : GetSoldeBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09184301 : Appel Jeun'Est GetSoldesBeneficiaire : 
+NumSite : 1073
+NumCarte : WUDCKKS8J3
+NumPartenaire : 2429
+NumArticle :4FB02FB8-DB57-4C22-8B7A-D2F7F07F854D
+TokenID : gjYwc+9uihiWs9sOkImIf5bSH6SJR4mV6sVXQyu3UBMvIL07Rkgviz77DMASIo5y
+20251230	09184301 : Token créé Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSU5FR1JPVVAiLCJhdWQiOiJkaWFsb2d1cCIsImV4cCI6IjE3NjcwODI3MjMiLCJzaWduaW5nQ3JlZGVudGlhbHMiOiJVRDE0dFhyU1k3NlNzZkgxMGs3OVBkMjg4ZlVwdEpydkJ4OUgifQ.butfdzsi40ABoIvk98yoCuIDHNT4B7qA0zCH2zq5uhg
+20251230	09184711 : Réponse Jeun'Est GetSoldesBeneficiaire : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+Num PM : 0
+Solde : 400
+Montant dernière transaction : 0
+Numéro de dossier : C6562B6B0D
+20251230	09184711 : Test Jeun'Est : GetSoldeBeneficiaire = OK
+20251230	09184711 : Test Jeun'Est : DebitBeneficiaire
+20251230	09184765 : DebitBeneficiaire : Début
+20251230	09184765 : DebitBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09185068 : EPASSJEUNE => DebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09185068 : Test Jeun'Est : DebitBeneficiaire = OK
+20251230	09185068 : Test Jeun'Est : annuleDebit
+20251230	09185121 : 
+annuleDebit : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09185550 : Infos retournées lors de l'annulation : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+NumPM : 0
+Solde : 784800
+Montant dernière transaction : 400
+Numéro de dossier : C6562B6B0D
+20251230	09185550 : EPASSJEUNE => AnnuleDebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09185550 : Test Jeun'Est : annuleDebit = OK
+20251230	09185552 : Test Jeun'Est n° 12
+20251230	09185606 : Test Jeun'Est : GetSoldeBeneficiaire
+20251230	09185606 : GetSoldeBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09185606 : Appel Jeun'Est GetSoldesBeneficiaire : 
+NumSite : 1073
+NumCarte : WUDCKKS8J3
+NumPartenaire : 2429
+NumArticle :4FB02FB8-DB57-4C22-8B7A-D2F7F07F854D
+TokenID : gjYwc+9uihiWs9sOkImIf5bSH6SJR4mV6sVXQyu3UBMvIL07Rkgviz77DMASIo5y
+20251230	09185606 : Token créé Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSU5FR1JPVVAiLCJhdWQiOiJkaWFsb2d1cCIsImV4cCI6IjE3NjcwODI3MzYiLCJzaWduaW5nQ3JlZGVudGlhbHMiOiJVRDE0dFhyU1k3NlNzZkgxMGs3OVBkMjg4ZlVwdEpydkJ4OUgifQ.ni2m8YuD921vN59LyUPIfmf2Dyoy4yq90FJEhKK2sBE
+20251230	09185899 : Réponse Jeun'Est GetSoldesBeneficiaire : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+Num PM : 0
+Solde : 400
+Montant dernière transaction : 0
+Numéro de dossier : C6562B6B0D
+20251230	09185899 : Test Jeun'Est : GetSoldeBeneficiaire = OK
+20251230	09185899 : Test Jeun'Est : DebitBeneficiaire
+20251230	09185951 : DebitBeneficiaire : Début
+20251230	09185951 : DebitBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09190393 : EPASSJEUNE => DebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09190393 : Test Jeun'Est : DebitBeneficiaire = OK
+20251230	09190393 : Test Jeun'Est : annuleDebit
+20251230	09190448 : 
+annuleDebit : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09190745 : Infos retournées lors de l'annulation : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+NumPM : 0
+Solde : 784800
+Montant dernière transaction : 400
+Numéro de dossier : C6562B6B0D
+20251230	09190745 : EPASSJEUNE => AnnuleDebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09190745 : Test Jeun'Est : annuleDebit = OK
+20251230	09190745 : Test Jeun'Est n° 13
+20251230	09190796 : Test Jeun'Est : GetSoldeBeneficiaire
+20251230	09190796 : GetSoldeBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09190796 : Appel Jeun'Est GetSoldesBeneficiaire : 
+NumSite : 1073
+NumCarte : WUDCKKS8J3
+NumPartenaire : 2429
+NumArticle :4FB02FB8-DB57-4C22-8B7A-D2F7F07F854D
+TokenID : gjYwc+9uihiWs9sOkImIf5bSH6SJR4mV6sVXQyu3UBMvIL07Rkgviz77DMASIo5y
+20251230	09190796 : Token créé Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSU5FR1JPVVAiLCJhdWQiOiJkaWFsb2d1cCIsImV4cCI6IjE3NjcwODI3NDciLCJzaWduaW5nQ3JlZGVudGlhbHMiOiJVRDE0dFhyU1k3NlNzZkgxMGs3OVBkMjg4ZlVwdEpydkJ4OUgifQ.N4CW5Eu7G8wRh0LX3mK0AYT264m50NVBHUFkzRd8ez4
+20251230	09191345 : Réponse Jeun'Est GetSoldesBeneficiaire : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+Num PM : 0
+Solde : 400
+Montant dernière transaction : 0
+Numéro de dossier : C6562B6B0D
+20251230	09191345 : Test Jeun'Est : GetSoldeBeneficiaire = OK
+20251230	09191345 : Test Jeun'Est : DebitBeneficiaire
+20251230	09191399 : DebitBeneficiaire : Début
+20251230	09191399 : DebitBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09191833 : EPASSJEUNE => DebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09191833 : Test Jeun'Est : DebitBeneficiaire = OK
+20251230	09191833 : Test Jeun'Est : annuleDebit
+20251230	09191886 : 
+annuleDebit : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09192288 : Infos retournées lors de l'annulation : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+NumPM : 0
+Solde : 784800
+Montant dernière transaction : 400
+Numéro de dossier : C6562B6B0D
+20251230	09192288 : EPASSJEUNE => AnnuleDebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09192288 : Test Jeun'Est : annuleDebit = OK
+20251230	09192288 : Test Jeun'Est n° 14
+20251230	09192341 : Test Jeun'Est : GetSoldeBeneficiaire
+20251230	09192341 : GetSoldeBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09192341 : Appel Jeun'Est GetSoldesBeneficiaire : 
+NumSite : 1073
+NumCarte : WUDCKKS8J3
+NumPartenaire : 2429
+NumArticle :4FB02FB8-DB57-4C22-8B7A-D2F7F07F854D
+TokenID : gjYwc+9uihiWs9sOkImIf5bSH6SJR4mV6sVXQyu3UBMvIL07Rkgviz77DMASIo5y
+20251230	09192341 : Token créé Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSU5FR1JPVVAiLCJhdWQiOiJkaWFsb2d1cCIsImV4cCI6IjE3NjcwODI3NjMiLCJzaWduaW5nQ3JlZGVudGlhbHMiOiJVRDE0dFhyU1k3NlNzZkgxMGs3OVBkMjg4ZlVwdEpydkJ4OUgifQ.cgjhPUt-5sWWV94xRTHgakqc7lgpOG8dPZqKXDNPUe8
+20251230	09192639 : Réponse Jeun'Est GetSoldesBeneficiaire : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+Num PM : 0
+Solde : 400
+Montant dernière transaction : 0
+Numéro de dossier : C6562B6B0D
+20251230	09192639 : Test Jeun'Est : GetSoldeBeneficiaire = OK
+20251230	09192639 : Test Jeun'Est : DebitBeneficiaire
+20251230	09192693 : DebitBeneficiaire : Début
+20251230	09192693 : DebitBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09193006 : EPASSJEUNE => DebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09193006 : Test Jeun'Est : DebitBeneficiaire = OK
+20251230	09193006 : Test Jeun'Est : annuleDebit
+20251230	09193059 : 
+annuleDebit : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09193472 : Infos retournées lors de l'annulation : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+NumPM : 0
+Solde : 784800
+Montant dernière transaction : 400
+Numéro de dossier : C6562B6B0D
+20251230	09193472 : EPASSJEUNE => AnnuleDebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09193472 : Test Jeun'Est : annuleDebit = OK
+20251230	09193472 : Test Jeun'Est n° 15
+20251230	09193526 : Test Jeun'Est : GetSoldeBeneficiaire
+20251230	09193526 : GetSoldeBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09193526 : Appel Jeun'Est GetSoldesBeneficiaire : 
+NumSite : 1073
+NumCarte : WUDCKKS8J3
+NumPartenaire : 2429
+NumArticle :4FB02FB8-DB57-4C22-8B7A-D2F7F07F854D
+TokenID : gjYwc+9uihiWs9sOkImIf5bSH6SJR4mV6sVXQyu3UBMvIL07Rkgviz77DMASIo5y
+20251230	09193526 : Token créé Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSU5FR1JPVVAiLCJhdWQiOiJkaWFsb2d1cCIsImV4cCI6IjE3NjcwODI3NzUiLCJzaWduaW5nQ3JlZGVudGlhbHMiOiJVRDE0dFhyU1k3NlNzZkgxMGs3OVBkMjg4ZlVwdEpydkJ4OUgifQ.g2p1Uvog256tYUmokx5CsYJXtJv_A0aV1v9qine7MwU
+20251230	09194012 : Réponse Jeun'Est GetSoldesBeneficiaire : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+Num PM : 0
+Solde : 400
+Montant dernière transaction : 0
+Numéro de dossier : C6562B6B0D
+20251230	09194012 : Test Jeun'Est : GetSoldeBeneficiaire = OK
+20251230	09194012 : Test Jeun'Est : DebitBeneficiaire
+20251230	09194064 : DebitBeneficiaire : Début
+20251230	09194064 : DebitBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09194503 : EPASSJEUNE => DebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09194503 : Test Jeun'Est : DebitBeneficiaire = OK
+20251230	09194503 : Test Jeun'Est : annuleDebit
+20251230	09194557 : 
+annuleDebit : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09195254 : Infos retournées lors de l'annulation : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+NumPM : 0
+Solde : 784800
+Montant dernière transaction : 400
+Numéro de dossier : C6562B6B0D
+20251230	09195254 : EPASSJEUNE => AnnuleDebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09195254 : Test Jeun'Est : annuleDebit = OK
+20251230	09195254 : Test Jeun'Est n° 16
+20251230	09195306 : Test Jeun'Est : GetSoldeBeneficiaire
+20251230	09195306 : GetSoldeBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09195306 : Appel Jeun'Est GetSoldesBeneficiaire : 
+NumSite : 1073
+NumCarte : WUDCKKS8J3
+NumPartenaire : 2429
+NumArticle :4FB02FB8-DB57-4C22-8B7A-D2F7F07F854D
+TokenID : gjYwc+9uihiWs9sOkImIf5bSH6SJR4mV6sVXQyu3UBMvIL07Rkgviz77DMASIo5y
+20251230	09195306 : Token créé Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSU5FR1JPVVAiLCJhdWQiOiJkaWFsb2d1cCIsImV4cCI6IjE3NjcwODI3OTMiLCJzaWduaW5nQ3JlZGVudGlhbHMiOiJVRDE0dFhyU1k3NlNzZkgxMGs3OVBkMjg4ZlVwdEpydkJ4OUgifQ.i6c7Y9Ock9nDfgTkFx7V_-5sA_V4dDk2u6b1h_o963o
+20251230	09195813 : Réponse Jeun'Est GetSoldesBeneficiaire : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+Num PM : 0
+Solde : 400
+Montant dernière transaction : 0
+Numéro de dossier : C6562B6B0D
+20251230	09195813 : Test Jeun'Est : GetSoldeBeneficiaire = OK
+20251230	09195813 : Test Jeun'Est : DebitBeneficiaire
+20251230	09195864 : DebitBeneficiaire : Début
+20251230	09195864 : DebitBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09200309 : EPASSJEUNE => DebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09200309 : Test Jeun'Est : DebitBeneficiaire = OK
+20251230	09200309 : Test Jeun'Est : annuleDebit
+20251230	09200361 : 
+annuleDebit : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09200667 : Infos retournées lors de l'annulation : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+NumPM : 0
+Solde : 784800
+Montant dernière transaction : 400
+Numéro de dossier : C6562B6B0D
+20251230	09200667 : EPASSJEUNE => AnnuleDebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09200667 : Test Jeun'Est : annuleDebit = OK
+20251230	09200667 : Test Jeun'Est n° 17
+20251230	09200719 : Test Jeun'Est : GetSoldeBeneficiaire
+20251230	09200719 : GetSoldeBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09200719 : Appel Jeun'Est GetSoldesBeneficiaire : 
+NumSite : 1073
+NumCarte : WUDCKKS8J3
+NumPartenaire : 2429
+NumArticle :4FB02FB8-DB57-4C22-8B7A-D2F7F07F854D
+TokenID : gjYwc+9uihiWs9sOkImIf5bSH6SJR4mV6sVXQyu3UBMvIL07Rkgviz77DMASIo5y
+20251230	09200719 : Token créé Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSU5FR1JPVVAiLCJhdWQiOiJkaWFsb2d1cCIsImV4cCI6IjE3NjcwODI4MDciLCJzaWduaW5nQ3JlZGVudGlhbHMiOiJVRDE0dFhyU1k3NlNzZkgxMGs3OVBkMjg4ZlVwdEpydkJ4OUgifQ.pQ1bmIX4NTV8XPr7vNhIs-h45qBw0vGQMkqd7as0zGY
+20251230	09201004 : Réponse Jeun'Est GetSoldesBeneficiaire : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+Num PM : 0
+Solde : 400
+Montant dernière transaction : 0
+Numéro de dossier : C6562B6B0D
+20251230	09201004 : Test Jeun'Est : GetSoldeBeneficiaire = OK
+20251230	09201004 : Test Jeun'Est : DebitBeneficiaire
+20251230	09201058 : DebitBeneficiaire : Début
+20251230	09201058 : DebitBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09201393 : EPASSJEUNE => DebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09201393 : Test Jeun'Est : DebitBeneficiaire = OK
+20251230	09201393 : Test Jeun'Est : annuleDebit
+20251230	09201446 : 
+annuleDebit : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09201847 : Infos retournées lors de l'annulation : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+NumPM : 0
+Solde : 784800
+Montant dernière transaction : 400
+Numéro de dossier : C6562B6B0D
+20251230	09201847 : EPASSJEUNE => AnnuleDebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09201847 : Test Jeun'Est : annuleDebit = OK
+20251230	09201847 : Test Jeun'Est n° 18
+20251230	09201900 : Test Jeun'Est : GetSoldeBeneficiaire
+20251230	09201900 : GetSoldeBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09201900 : Appel Jeun'Est GetSoldesBeneficiaire : 
+NumSite : 1073
+NumCarte : WUDCKKS8J3
+NumPartenaire : 2429
+NumArticle :4FB02FB8-DB57-4C22-8B7A-D2F7F07F854D
+TokenID : gjYwc+9uihiWs9sOkImIf5bSH6SJR4mV6sVXQyu3UBMvIL07Rkgviz77DMASIo5y
+20251230	09201900 : Token créé Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSU5FR1JPVVAiLCJhdWQiOiJkaWFsb2d1cCIsImV4cCI6IjE3NjcwODI4MTkiLCJzaWduaW5nQ3JlZGVudGlhbHMiOiJVRDE0dFhyU1k3NlNzZkgxMGs3OVBkMjg4ZlVwdEpydkJ4OUgifQ.s6jrhj89ryuLlpRnYR9IwYeG5TOmbb7tRjEpdDSnpos
+20251230	09202335 : Réponse Jeun'Est GetSoldesBeneficiaire : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+Num PM : 0
+Solde : 400
+Montant dernière transaction : 0
+Numéro de dossier : C6562B6B0D
+20251230	09202335 : Test Jeun'Est : GetSoldeBeneficiaire = OK
+20251230	09202335 : Test Jeun'Est : DebitBeneficiaire
+20251230	09202387 : DebitBeneficiaire : Début
+20251230	09202387 : DebitBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09202710 : EPASSJEUNE => DebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09202710 : Test Jeun'Est : DebitBeneficiaire = OK
+20251230	09202710 : Test Jeun'Est : annuleDebit
+20251230	09202766 : 
+annuleDebit : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09203210 : Infos retournées lors de l'annulation : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+NumPM : 0
+Solde : 784800
+Montant dernière transaction : 400
+Numéro de dossier : C6562B6B0D
+20251230	09203210 : EPASSJEUNE => AnnuleDebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09203210 : Test Jeun'Est : annuleDebit = OK
+20251230	09203210 : Test Jeun'Est n° 19
+20251230	09203263 : Test Jeun'Est : GetSoldeBeneficiaire
+20251230	09203263 : GetSoldeBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09203263 : Appel Jeun'Est GetSoldesBeneficiaire : 
+NumSite : 1073
+NumCarte : WUDCKKS8J3
+NumPartenaire : 2429
+NumArticle :4FB02FB8-DB57-4C22-8B7A-D2F7F07F854D
+TokenID : gjYwc+9uihiWs9sOkImIf5bSH6SJR4mV6sVXQyu3UBMvIL07Rkgviz77DMASIo5y
+20251230	09203263 : Token créé Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSU5FR1JPVVAiLCJhdWQiOiJkaWFsb2d1cCIsImV4cCI6IjE3NjcwODI4MzIiLCJzaWduaW5nQ3JlZGVudGlhbHMiOiJVRDE0dFhyU1k3NlNzZkgxMGs3OVBkMjg4ZlVwdEpydkJ4OUgifQ.GXVonDpa1PCjFgQtliZT4hsesa4Rq4-9-rfFjFpMZac
+20251230	09203670 : Réponse Jeun'Est GetSoldesBeneficiaire : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+Num PM : 0
+Solde : 400
+Montant dernière transaction : 0
+Numéro de dossier : C6562B6B0D
+20251230	09203670 : Test Jeun'Est : GetSoldeBeneficiaire = OK
+20251230	09203670 : Test Jeun'Est : DebitBeneficiaire
+20251230	09203722 : DebitBeneficiaire : Début
+20251230	09203722 : DebitBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09204160 : EPASSJEUNE => DebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09204160 : Test Jeun'Est : DebitBeneficiaire = OK
+20251230	09204160 : Test Jeun'Est : annuleDebit
+20251230	09204215 : 
+annuleDebit : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09204609 : Infos retournées lors de l'annulation : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+NumPM : 0
+Solde : 784800
+Montant dernière transaction : 400
+Numéro de dossier : C6562B6B0D
+20251230	09204609 : EPASSJEUNE => AnnuleDebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09204609 : Test Jeun'Est : annuleDebit = OK
+20251230	09204609 : Test Jeun'Est n° 20
+20251230	09204663 : Test Jeun'Est : GetSoldeBeneficiaire
+20251230	09204663 : GetSoldeBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09204663 : Appel Jeun'Est GetSoldesBeneficiaire : 
+NumSite : 1073
+NumCarte : WUDCKKS8J3
+NumPartenaire : 2429
+NumArticle :4FB02FB8-DB57-4C22-8B7A-D2F7F07F854D
+TokenID : gjYwc+9uihiWs9sOkImIf5bSH6SJR4mV6sVXQyu3UBMvIL07Rkgviz77DMASIo5y
+20251230	09204663 : Token créé Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSU5FR1JPVVAiLCJhdWQiOiJkaWFsb2d1cCIsImV4cCI6IjE3NjcwODI4NDYiLCJzaWduaW5nQ3JlZGVudGlhbHMiOiJVRDE0dFhyU1k3NlNzZkgxMGs3OVBkMjg4ZlVwdEpydkJ4OUgifQ.ZbfwblaCniicbZVaCnIXcM5wszwLpRTvHmvoZCQHiWE
+20251230	09205168 : Réponse Jeun'Est GetSoldesBeneficiaire : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+Num PM : 0
+Solde : 400
+Montant dernière transaction : 0
+Numéro de dossier : C6562B6B0D
+20251230	09205168 : Test Jeun'Est : GetSoldeBeneficiaire = OK
+20251230	09205168 : Test Jeun'Est : DebitBeneficiaire
+20251230	09205220 : DebitBeneficiaire : Début
+20251230	09205220 : DebitBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09205793 : EPASSJEUNE => DebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09205793 : Test Jeun'Est : DebitBeneficiaire = OK
+20251230	09205793 : Test Jeun'Est : annuleDebit
+20251230	09205845 : 
+annuleDebit : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09210323 : Infos retournées lors de l'annulation : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+NumPM : 0
+Solde : 784800
+Montant dernière transaction : 400
+Numéro de dossier : C6562B6B0D
+20251230	09210323 : EPASSJEUNE => AnnuleDebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09210323 : Test Jeun'Est : annuleDebit = OK
+20251230	09210323 : Test Jeun'Est n° 21
+20251230	09210375 : Test Jeun'Est : GetSoldeBeneficiaire
+20251230	09210375 : GetSoldeBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09210375 : Appel Jeun'Est GetSoldesBeneficiaire : 
+NumSite : 1073
+NumCarte : WUDCKKS8J3
+NumPartenaire : 2429
+NumArticle :4FB02FB8-DB57-4C22-8B7A-D2F7F07F854D
+TokenID : gjYwc+9uihiWs9sOkImIf5bSH6SJR4mV6sVXQyu3UBMvIL07Rkgviz77DMASIo5y
+20251230	09210375 : Token créé Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSU5FR1JPVVAiLCJhdWQiOiJkaWFsb2d1cCIsImV4cCI6IjE3NjcwODI4NjMiLCJzaWduaW5nQ3JlZGVudGlhbHMiOiJVRDE0dFhyU1k3NlNzZkgxMGs3OVBkMjg4ZlVwdEpydkJ4OUgifQ.NwIlfagyN7Nh_JOVCbLn6nfGHSFlir0T1meV3brZYdQ
+20251230	09210832 : Réponse Jeun'Est GetSoldesBeneficiaire : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+Num PM : 0
+Solde : 400
+Montant dernière transaction : 0
+Numéro de dossier : C6562B6B0D
+20251230	09210832 : Test Jeun'Est : GetSoldeBeneficiaire = OK
+20251230	09210832 : Test Jeun'Est : DebitBeneficiaire
+20251230	09210886 : DebitBeneficiaire : Début
+20251230	09210886 : DebitBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09211302 : EPASSJEUNE => DebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09211302 : Test Jeun'Est : DebitBeneficiaire = OK
+20251230	09211302 : Test Jeun'Est : annuleDebit
+20251230	09211355 : 
+annuleDebit : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09211798 : Infos retournées lors de l'annulation : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+NumPM : 0
+Solde : 784800
+Montant dernière transaction : 400
+Numéro de dossier : C6562B6B0D
+20251230	09211798 : EPASSJEUNE => AnnuleDebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09211798 : Test Jeun'Est : annuleDebit = OK
+20251230	09211798 : Test Jeun'Est n° 22
+20251230	09211850 : Test Jeun'Est : GetSoldeBeneficiaire
+20251230	09211850 : GetSoldeBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09211850 : Appel Jeun'Est GetSoldesBeneficiaire : 
+NumSite : 1073
+NumCarte : WUDCKKS8J3
+NumPartenaire : 2429
+NumArticle :4FB02FB8-DB57-4C22-8B7A-D2F7F07F854D
+TokenID : gjYwc+9uihiWs9sOkImIf5bSH6SJR4mV6sVXQyu3UBMvIL07Rkgviz77DMASIo5y
+20251230	09211850 : Token créé Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSU5FR1JPVVAiLCJhdWQiOiJkaWFsb2d1cCIsImV4cCI6IjE3NjcwODI4NzgiLCJzaWduaW5nQ3JlZGVudGlhbHMiOiJVRDE0dFhyU1k3NlNzZkgxMGs3OVBkMjg4ZlVwdEpydkJ4OUgifQ.ikWN_gy7Dg7wNTEegHTKLEEHNV_J1MSYiS4TW01l86w
+20251230	09212271 : Réponse Jeun'Est GetSoldesBeneficiaire : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+Num PM : 0
+Solde : 400
+Montant dernière transaction : 0
+Numéro de dossier : C6562B6B0D
+20251230	09212271 : Test Jeun'Est : GetSoldeBeneficiaire = OK
+20251230	09212271 : Test Jeun'Est : DebitBeneficiaire
+20251230	09212325 : DebitBeneficiaire : Début
+20251230	09212325 : DebitBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09212755 : EPASSJEUNE => DebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09212755 : Test Jeun'Est : DebitBeneficiaire = OK
+20251230	09212755 : Test Jeun'Est : annuleDebit
+20251230	09212808 : 
+annuleDebit : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09213238 : Infos retournées lors de l'annulation : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+NumPM : 0
+Solde : 784800
+Montant dernière transaction : 400
+Numéro de dossier : C6562B6B0D
+20251230	09213238 : EPASSJEUNE => AnnuleDebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09213238 : Test Jeun'Est : annuleDebit = OK
+20251230	09213238 : Test Jeun'Est n° 23
+20251230	09213291 : Test Jeun'Est : GetSoldeBeneficiaire
+20251230	09213291 : GetSoldeBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09213291 : Appel Jeun'Est GetSoldesBeneficiaire : 
+NumSite : 1073
+NumCarte : WUDCKKS8J3
+NumPartenaire : 2429
+NumArticle :4FB02FB8-DB57-4C22-8B7A-D2F7F07F854D
+TokenID : gjYwc+9uihiWs9sOkImIf5bSH6SJR4mV6sVXQyu3UBMvIL07Rkgviz77DMASIo5y
+20251230	09213291 : Token créé Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSU5FR1JPVVAiLCJhdWQiOiJkaWFsb2d1cCIsImV4cCI6IjE3NjcwODI4OTIiLCJzaWduaW5nQ3JlZGVudGlhbHMiOiJVRDE0dFhyU1k3NlNzZkgxMGs3OVBkMjg4ZlVwdEpydkJ4OUgifQ.UA84NVlxA2QncRc8UeTl0Q6kQvR8CYy7mFHW5MVJx2U
+20251230	09213698 : Réponse Jeun'Est GetSoldesBeneficiaire : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+Num PM : 0
+Solde : 400
+Montant dernière transaction : 0
+Numéro de dossier : C6562B6B0D
+20251230	09213698 : Test Jeun'Est : GetSoldeBeneficiaire = OK
+20251230	09213698 : Test Jeun'Est : DebitBeneficiaire
+20251230	09213750 : DebitBeneficiaire : Début
+20251230	09213750 : DebitBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09214174 : EPASSJEUNE => DebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09214174 : Test Jeun'Est : DebitBeneficiaire = OK
+20251230	09214174 : Test Jeun'Est : annuleDebit
+20251230	09214227 : 
+annuleDebit : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09214640 : Infos retournées lors de l'annulation : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+NumPM : 0
+Solde : 784800
+Montant dernière transaction : 400
+Numéro de dossier : C6562B6B0D
+20251230	09214640 : EPASSJEUNE => AnnuleDebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09214640 : Test Jeun'Est : annuleDebit = OK
+20251230	09214640 : Test Jeun'Est n° 24
+20251230	09214692 : Test Jeun'Est : GetSoldeBeneficiaire
+20251230	09214692 : GetSoldeBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09214692 : Appel Jeun'Est GetSoldesBeneficiaire : 
+NumSite : 1073
+NumCarte : WUDCKKS8J3
+NumPartenaire : 2429
+NumArticle :4FB02FB8-DB57-4C22-8B7A-D2F7F07F854D
+TokenID : gjYwc+9uihiWs9sOkImIf5bSH6SJR4mV6sVXQyu3UBMvIL07Rkgviz77DMASIo5y
+20251230	09214692 : Token créé Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSU5FR1JPVVAiLCJhdWQiOiJkaWFsb2d1cCIsImV4cCI6IjE3NjcwODI5MDYiLCJzaWduaW5nQ3JlZGVudGlhbHMiOiJVRDE0dFhyU1k3NlNzZkgxMGs3OVBkMjg4ZlVwdEpydkJ4OUgifQ.gbDF0TFONQURGhFLxywfuVefjw69IqEWPPCZP7KllG8
+20251230	09215139 : Réponse Jeun'Est GetSoldesBeneficiaire : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+Num PM : 0
+Solde : 400
+Montant dernière transaction : 0
+Numéro de dossier : C6562B6B0D
+20251230	09215139 : Test Jeun'Est : GetSoldeBeneficiaire = OK
+20251230	09215139 : Test Jeun'Est : DebitBeneficiaire
+20251230	09215192 : DebitBeneficiaire : Début
+20251230	09215192 : DebitBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09215685 : EPASSJEUNE => DebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09215685 : Test Jeun'Est : DebitBeneficiaire = OK
+20251230	09215685 : Test Jeun'Est : annuleDebit
+20251230	09215737 : 
+annuleDebit : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09220260 : Infos retournées lors de l'annulation : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+NumPM : 0
+Solde : 784800
+Montant dernière transaction : 400
+Numéro de dossier : C6562B6B0D
+20251230	09220260 : EPASSJEUNE => AnnuleDebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09220260 : Test Jeun'Est : annuleDebit = OK
+20251230	09220260 : Test Jeun'Est n° 25
+20251230	09220312 : Test Jeun'Est : GetSoldeBeneficiaire
+20251230	09220312 : GetSoldeBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09220312 : Appel Jeun'Est GetSoldesBeneficiaire : 
+NumSite : 1073
+NumCarte : WUDCKKS8J3
+NumPartenaire : 2429
+NumArticle :4FB02FB8-DB57-4C22-8B7A-D2F7F07F854D
+TokenID : gjYwc+9uihiWs9sOkImIf5bSH6SJR4mV6sVXQyu3UBMvIL07Rkgviz77DMASIo5y
+20251230	09220312 : Token créé Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSU5FR1JPVVAiLCJhdWQiOiJkaWFsb2d1cCIsImV4cCI6IjE3NjcwODI5MjMiLCJzaWduaW5nQ3JlZGVudGlhbHMiOiJVRDE0dFhyU1k3NlNzZkgxMGs3OVBkMjg4ZlVwdEpydkJ4OUgifQ.K-COteLU4lto78b9t6TDiAsvq0w6Mvk1hJKc7kcdnys
+20251230	09220796 : Réponse Jeun'Est GetSoldesBeneficiaire : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+Num PM : 0
+Solde : 400
+Montant dernière transaction : 0
+Numéro de dossier : C6562B6B0D
+20251230	09220796 : Test Jeun'Est : GetSoldeBeneficiaire = OK
+20251230	09220796 : Test Jeun'Est : DebitBeneficiaire
+20251230	09220848 : DebitBeneficiaire : Début
+20251230	09220848 : DebitBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09221349 : EPASSJEUNE => DebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09221349 : Test Jeun'Est : DebitBeneficiaire = OK
+20251230	09221349 : Test Jeun'Est : annuleDebit
+20251230	09221402 : 
+annuleDebit : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09221837 : Infos retournées lors de l'annulation : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+NumPM : 0
+Solde : 784800
+Montant dernière transaction : 400
+Numéro de dossier : C6562B6B0D
+20251230	09221837 : EPASSJEUNE => AnnuleDebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09221837 : Test Jeun'Est : annuleDebit = OK
+20251230	09221837 : Test Jeun'Est n° 26
+20251230	09221891 : Test Jeun'Est : GetSoldeBeneficiaire
+20251230	09221891 : GetSoldeBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09221891 : Appel Jeun'Est GetSoldesBeneficiaire : 
+NumSite : 1073
+NumCarte : WUDCKKS8J3
+NumPartenaire : 2429
+NumArticle :4FB02FB8-DB57-4C22-8B7A-D2F7F07F854D
+TokenID : gjYwc+9uihiWs9sOkImIf5bSH6SJR4mV6sVXQyu3UBMvIL07Rkgviz77DMASIo5y
+20251230	09221891 : Token créé Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSU5FR1JPVVAiLCJhdWQiOiJkaWFsb2d1cCIsImV4cCI6IjE3NjcwODI5MzgiLCJzaWduaW5nQ3JlZGVudGlhbHMiOiJVRDE0dFhyU1k3NlNzZkgxMGs3OVBkMjg4ZlVwdEpydkJ4OUgifQ.IQSMvPEhVlFn4_67usMtasRWWI4DOAbmaivcYZip_Cw
+20251230	09222303 : Réponse Jeun'Est GetSoldesBeneficiaire : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+Num PM : 0
+Solde : 400
+Montant dernière transaction : 0
+Numéro de dossier : C6562B6B0D
+20251230	09222303 : Test Jeun'Est : GetSoldeBeneficiaire = OK
+20251230	09222303 : Test Jeun'Est : DebitBeneficiaire
+20251230	09222357 : DebitBeneficiaire : Début
+20251230	09222357 : DebitBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09222785 : EPASSJEUNE => DebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09222785 : Test Jeun'Est : DebitBeneficiaire = OK
+20251230	09222785 : Test Jeun'Est : annuleDebit
+20251230	09222837 : 
+annuleDebit : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09223241 : Infos retournées lors de l'annulation : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+NumPM : 0
+Solde : 784800
+Montant dernière transaction : 400
+Numéro de dossier : C6562B6B0D
+20251230	09223241 : EPASSJEUNE => AnnuleDebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09223241 : Test Jeun'Est : annuleDebit = OK
+20251230	09223241 : Test Jeun'Est n° 27
+20251230	09223294 : Test Jeun'Est : GetSoldeBeneficiaire
+20251230	09223294 : GetSoldeBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09223294 : Appel Jeun'Est GetSoldesBeneficiaire : 
+NumSite : 1073
+NumCarte : WUDCKKS8J3
+NumPartenaire : 2429
+NumArticle :4FB02FB8-DB57-4C22-8B7A-D2F7F07F854D
+TokenID : gjYwc+9uihiWs9sOkImIf5bSH6SJR4mV6sVXQyu3UBMvIL07Rkgviz77DMASIo5y
+20251230	09223294 : Token créé Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSU5FR1JPVVAiLCJhdWQiOiJkaWFsb2d1cCIsImV4cCI6IjE3NjcwODI5NTIiLCJzaWduaW5nQ3JlZGVudGlhbHMiOiJVRDE0dFhyU1k3NlNzZkgxMGs3OVBkMjg4ZlVwdEpydkJ4OUgifQ.Yn38YcL45600RaP_V0h1-SsGZkE3ZnKEKaYuJ41k_cY
+20251230	09223788 : Réponse Jeun'Est GetSoldesBeneficiaire : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+Num PM : 0
+Solde : 400
+Montant dernière transaction : 0
+Numéro de dossier : C6562B6B0D
+20251230	09223788 : Test Jeun'Est : GetSoldeBeneficiaire = OK
+20251230	09223788 : Test Jeun'Est : DebitBeneficiaire
+20251230	09223840 : DebitBeneficiaire : Début
+20251230	09223840 : DebitBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09224300 : EPASSJEUNE => DebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09224300 : Test Jeun'Est : DebitBeneficiaire = OK
+20251230	09224300 : Test Jeun'Est : annuleDebit
+20251230	09224352 : 
+annuleDebit : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09224757 : Infos retournées lors de l'annulation : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+NumPM : 0
+Solde : 784800
+Montant dernière transaction : 400
+Numéro de dossier : C6562B6B0D
+20251230	09224757 : EPASSJEUNE => AnnuleDebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09224757 : Test Jeun'Est : annuleDebit = OK
+20251230	09224757 : Test Jeun'Est n° 28
+20251230	09224812 : Test Jeun'Est : GetSoldeBeneficiaire
+20251230	09224812 : GetSoldeBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09224812 : Appel Jeun'Est GetSoldesBeneficiaire : 
+NumSite : 1073
+NumCarte : WUDCKKS8J3
+NumPartenaire : 2429
+NumArticle :4FB02FB8-DB57-4C22-8B7A-D2F7F07F854D
+TokenID : gjYwc+9uihiWs9sOkImIf5bSH6SJR4mV6sVXQyu3UBMvIL07Rkgviz77DMASIo5y
+20251230	09224812 : Token créé Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSU5FR1JPVVAiLCJhdWQiOiJkaWFsb2d1cCIsImV4cCI6IjE3NjcwODI5NjgiLCJzaWduaW5nQ3JlZGVudGlhbHMiOiJVRDE0dFhyU1k3NlNzZkgxMGs3OVBkMjg4ZlVwdEpydkJ4OUgifQ.RC7SvSAialGg6j_1YX1fS6nXpyg2UnrPLC9HRyAnrKs
+20251230	09225201 : Réponse Jeun'Est GetSoldesBeneficiaire : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+Num PM : 0
+Solde : 400
+Montant dernière transaction : 0
+Numéro de dossier : C6562B6B0D
+20251230	09225201 : Test Jeun'Est : GetSoldeBeneficiaire = OK
+20251230	09225201 : Test Jeun'Est : DebitBeneficiaire
+20251230	09225253 : DebitBeneficiaire : Début
+20251230	09225253 : DebitBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09225667 : EPASSJEUNE => DebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09225667 : Test Jeun'Est : DebitBeneficiaire = OK
+20251230	09225667 : Test Jeun'Est : annuleDebit
+20251230	09225720 : 
+annuleDebit : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09230126 : Infos retournées lors de l'annulation : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+NumPM : 0
+Solde : 784800
+Montant dernière transaction : 400
+Numéro de dossier : C6562B6B0D
+20251230	09230126 : EPASSJEUNE => AnnuleDebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09230126 : Test Jeun'Est : annuleDebit = OK
+20251230	09230126 : Test Jeun'Est n° 29
+20251230	09230180 : Test Jeun'Est : GetSoldeBeneficiaire
+20251230	09230180 : GetSoldeBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09230180 : Appel Jeun'Est GetSoldesBeneficiaire : 
+NumSite : 1073
+NumCarte : WUDCKKS8J3
+NumPartenaire : 2429
+NumArticle :4FB02FB8-DB57-4C22-8B7A-D2F7F07F854D
+TokenID : gjYwc+9uihiWs9sOkImIf5bSH6SJR4mV6sVXQyu3UBMvIL07Rkgviz77DMASIo5y
+20251230	09230180 : Token créé Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSU5FR1JPVVAiLCJhdWQiOiJkaWFsb2d1cCIsImV4cCI6IjE3NjcwODI5ODEiLCJzaWduaW5nQ3JlZGVudGlhbHMiOiJVRDE0dFhyU1k3NlNzZkgxMGs3OVBkMjg4ZlVwdEpydkJ4OUgifQ.RxJyfF2J4yQEyUwOpFp6Dvr5s2wtt9nm4uUuie8nvpM
+20251230	09230584 : Réponse Jeun'Est GetSoldesBeneficiaire : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+Num PM : 0
+Solde : 400
+Montant dernière transaction : 0
+Numéro de dossier : C6562B6B0D
+20251230	09230584 : Test Jeun'Est : GetSoldeBeneficiaire = OK
+20251230	09230584 : Test Jeun'Est : DebitBeneficiaire
+20251230	09230636 : DebitBeneficiaire : Début
+20251230	09230636 : DebitBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09231181 : EPASSJEUNE => DebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09231181 : Test Jeun'Est : DebitBeneficiaire = OK
+20251230	09231181 : Test Jeun'Est : annuleDebit
+20251230	09231233 : 
+annuleDebit : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09231668 : Infos retournées lors de l'annulation : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+NumPM : 0
+Solde : 784800
+Montant dernière transaction : 400
+Numéro de dossier : C6562B6B0D
+20251230	09231668 : EPASSJEUNE => AnnuleDebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09231668 : Test Jeun'Est : annuleDebit = OK
+20251230	09231668 : Test Jeun'Est n° 30
+20251230	09231721 : Test Jeun'Est : GetSoldeBeneficiaire
+20251230	09231721 : GetSoldeBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09231721 : Appel Jeun'Est GetSoldesBeneficiaire : 
+NumSite : 1073
+NumCarte : WUDCKKS8J3
+NumPartenaire : 2429
+NumArticle :4FB02FB8-DB57-4C22-8B7A-D2F7F07F854D
+TokenID : gjYwc+9uihiWs9sOkImIf5bSH6SJR4mV6sVXQyu3UBMvIL07Rkgviz77DMASIo5y
+20251230	09231721 : Token créé Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSU5FR1JPVVAiLCJhdWQiOiJkaWFsb2d1cCIsImV4cCI6IjE3NjcwODI5OTciLCJzaWduaW5nQ3JlZGVudGlhbHMiOiJVRDE0dFhyU1k3NlNzZkgxMGs3OVBkMjg4ZlVwdEpydkJ4OUgifQ.a5adxr9Q1YvSMWnbN1626Y19FE42NwSJUUZmsKFYyGY
+20251230	09232118 : Réponse Jeun'Est GetSoldesBeneficiaire : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+Num PM : 0
+Solde : 400
+Montant dernière transaction : 0
+Numéro de dossier : C6562B6B0D
+20251230	09232118 : Test Jeun'Est : GetSoldeBeneficiaire = OK
+20251230	09232118 : Test Jeun'Est : DebitBeneficiaire
+20251230	09232171 : DebitBeneficiaire : Début
+20251230	09232171 : DebitBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09232615 : EPASSJEUNE => DebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09232615 : Test Jeun'Est : DebitBeneficiaire = OK
+20251230	09232616 : Test Jeun'Est : annuleDebit
+20251230	09232669 : 
+annuleDebit : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09233329 : Infos retournées lors de l'annulation : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+NumPM : 0
+Solde : 784800
+Montant dernière transaction : 400
+Numéro de dossier : C6562B6B0D
+20251230	09233329 : EPASSJEUNE => AnnuleDebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09233329 : Test Jeun'Est : annuleDebit = OK
+20251230	09233329 : Test Jeun'Est n° 31
+20251230	09233382 : Test Jeun'Est : GetSoldeBeneficiaire
+20251230	09233382 : GetSoldeBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09233382 : Appel Jeun'Est GetSoldesBeneficiaire : 
+NumSite : 1073
+NumCarte : WUDCKKS8J3
+NumPartenaire : 2429
+NumArticle :4FB02FB8-DB57-4C22-8B7A-D2F7F07F854D
+TokenID : gjYwc+9uihiWs9sOkImIf5bSH6SJR4mV6sVXQyu3UBMvIL07Rkgviz77DMASIo5y
+20251230	09233382 : Token créé Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSU5FR1JPVVAiLCJhdWQiOiJkaWFsb2d1cCIsImV4cCI6IjE3NjcwODMwMTMiLCJzaWduaW5nQ3JlZGVudGlhbHMiOiJVRDE0dFhyU1k3NlNzZkgxMGs3OVBkMjg4ZlVwdEpydkJ4OUgifQ.bgxEy3dn7gIz6vSuepF-LZklFpSniBqmu4VlY7jU1ns
+20251230	09233822 : Réponse Jeun'Est GetSoldesBeneficiaire : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+Num PM : 0
+Solde : 400
+Montant dernière transaction : 0
+Numéro de dossier : C6562B6B0D
+20251230	09233822 : Test Jeun'Est : GetSoldeBeneficiaire = OK
+20251230	09233822 : Test Jeun'Est : DebitBeneficiaire
+20251230	09233875 : DebitBeneficiaire : Début
+20251230	09233875 : DebitBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09234325 : EPASSJEUNE => DebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09234325 : Test Jeun'Est : DebitBeneficiaire = OK
+20251230	09234325 : Test Jeun'Est : annuleDebit
+20251230	09234378 : 
+annuleDebit : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09234799 : Infos retournées lors de l'annulation : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+NumPM : 0
+Solde : 784800
+Montant dernière transaction : 400
+Numéro de dossier : C6562B6B0D
+20251230	09234799 : EPASSJEUNE => AnnuleDebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09234799 : Test Jeun'Est : annuleDebit = OK
+20251230	09234799 : Test Jeun'Est n° 32
+20251230	09234852 : Test Jeun'Est : GetSoldeBeneficiaire
+20251230	09234852 : GetSoldeBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09234852 : Appel Jeun'Est GetSoldesBeneficiaire : 
+NumSite : 1073
+NumCarte : WUDCKKS8J3
+NumPartenaire : 2429
+NumArticle :4FB02FB8-DB57-4C22-8B7A-D2F7F07F854D
+TokenID : gjYwc+9uihiWs9sOkImIf5bSH6SJR4mV6sVXQyu3UBMvIL07Rkgviz77DMASIo5y
+20251230	09234852 : Token créé Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSU5FR1JPVVAiLCJhdWQiOiJkaWFsb2d1cCIsImV4cCI6IjE3NjcwODMwMjgiLCJzaWduaW5nQ3JlZGVudGlhbHMiOiJVRDE0dFhyU1k3NlNzZkgxMGs3OVBkMjg4ZlVwdEpydkJ4OUgifQ.KEX2tKFkpvaJY3CVpA4qEYvGb5NqtDgmiFp1JODwcQw
+20251230	09235279 : Réponse Jeun'Est GetSoldesBeneficiaire : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+Num PM : 0
+Solde : 400
+Montant dernière transaction : 0
+Numéro de dossier : C6562B6B0D
+20251230	09235279 : Test Jeun'Est : GetSoldeBeneficiaire = OK
+20251230	09235279 : Test Jeun'Est : DebitBeneficiaire
+20251230	09235330 : DebitBeneficiaire : Début
+20251230	09235330 : DebitBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09235807 : EPASSJEUNE => DebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09235807 : Test Jeun'Est : DebitBeneficiaire = OK
+20251230	09235807 : Test Jeun'Est : annuleDebit
+20251230	09235859 : 
+annuleDebit : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09240259 : Infos retournées lors de l'annulation : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+NumPM : 0
+Solde : 784800
+Montant dernière transaction : 400
+Numéro de dossier : C6562B6B0D
+20251230	09240259 : EPASSJEUNE => AnnuleDebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09240259 : Test Jeun'Est : annuleDebit = OK
+20251230	09240259 : Test Jeun'Est n° 33
+20251230	09240313 : Test Jeun'Est : GetSoldeBeneficiaire
+20251230	09240313 : GetSoldeBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09240313 : Appel Jeun'Est GetSoldesBeneficiaire : 
+NumSite : 1073
+NumCarte : WUDCKKS8J3
+NumPartenaire : 2429
+NumArticle :4FB02FB8-DB57-4C22-8B7A-D2F7F07F854D
+TokenID : gjYwc+9uihiWs9sOkImIf5bSH6SJR4mV6sVXQyu3UBMvIL07Rkgviz77DMASIo5y
+20251230	09240313 : Token créé Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSU5FR1JPVVAiLCJhdWQiOiJkaWFsb2d1cCIsImV4cCI6IjE3NjcwODMwNDMiLCJzaWduaW5nQ3JlZGVudGlhbHMiOiJVRDE0dFhyU1k3NlNzZkgxMGs3OVBkMjg4ZlVwdEpydkJ4OUgifQ.TZMYr5KcMXr3_H6GEK2KRq-Y45OBxiikWLjjKYb0PQ0
+20251230	09240722 : Réponse Jeun'Est GetSoldesBeneficiaire : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+Num PM : 0
+Solde : 400
+Montant dernière transaction : 0
+Numéro de dossier : C6562B6B0D
+20251230	09240722 : Test Jeun'Est : GetSoldeBeneficiaire = OK
+20251230	09240722 : Test Jeun'Est : DebitBeneficiaire
+20251230	09240776 : DebitBeneficiaire : Début
+20251230	09240776 : DebitBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09241230 : EPASSJEUNE => DebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09241230 : Test Jeun'Est : DebitBeneficiaire = OK
+20251230	09241230 : Test Jeun'Est : annuleDebit
+20251230	09241284 : 
+annuleDebit : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09241707 : Infos retournées lors de l'annulation : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+NumPM : 0
+Solde : 784800
+Montant dernière transaction : 400
+Numéro de dossier : C6562B6B0D
+20251230	09241707 : EPASSJEUNE => AnnuleDebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09241707 : Test Jeun'Est : annuleDebit = OK
+20251230	09241707 : Test Jeun'Est n° 34
+20251230	09241761 : Test Jeun'Est : GetSoldeBeneficiaire
+20251230	09241761 : GetSoldeBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09241761 : Appel Jeun'Est GetSoldesBeneficiaire : 
+NumSite : 1073
+NumCarte : WUDCKKS8J3
+NumPartenaire : 2429
+NumArticle :4FB02FB8-DB57-4C22-8B7A-D2F7F07F854D
+TokenID : gjYwc+9uihiWs9sOkImIf5bSH6SJR4mV6sVXQyu3UBMvIL07Rkgviz77DMASIo5y
+20251230	09241761 : Token créé Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSU5FR1JPVVAiLCJhdWQiOiJkaWFsb2d1cCIsImV4cCI6IjE3NjcwODMwNTciLCJzaWduaW5nQ3JlZGVudGlhbHMiOiJVRDE0dFhyU1k3NlNzZkgxMGs3OVBkMjg4ZlVwdEpydkJ4OUgifQ.sUgJYh3ogGgqUuDzeLIW0Y4KTO2cYEDXv9YQx3ONLx4
+20251230	09242184 : Réponse Jeun'Est GetSoldesBeneficiaire : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+Num PM : 0
+Solde : 400
+Montant dernière transaction : 0
+Numéro de dossier : C6562B6B0D
+20251230	09242184 : Test Jeun'Est : GetSoldeBeneficiaire = OK
+20251230	09242184 : Test Jeun'Est : DebitBeneficiaire
+20251230	09242235 : DebitBeneficiaire : Début
+20251230	09242235 : DebitBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09242762 : EPASSJEUNE => DebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09242762 : Test Jeun'Est : DebitBeneficiaire = OK
+20251230	09242762 : Test Jeun'Est : annuleDebit
+20251230	09242815 : 
+annuleDebit : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09243230 : Infos retournées lors de l'annulation : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+NumPM : 0
+Solde : 784800
+Montant dernière transaction : 400
+Numéro de dossier : C6562B6B0D
+20251230	09243230 : EPASSJEUNE => AnnuleDebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09243230 : Test Jeun'Est : annuleDebit = OK
+20251230	09243230 : Test Jeun'Est n° 35
+20251230	09243282 : Test Jeun'Est : GetSoldeBeneficiaire
+20251230	09243282 : GetSoldeBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09243282 : Appel Jeun'Est GetSoldesBeneficiaire : 
+NumSite : 1073
+NumCarte : WUDCKKS8J3
+NumPartenaire : 2429
+NumArticle :4FB02FB8-DB57-4C22-8B7A-D2F7F07F854D
+TokenID : gjYwc+9uihiWs9sOkImIf5bSH6SJR4mV6sVXQyu3UBMvIL07Rkgviz77DMASIo5y
+20251230	09243282 : Token créé Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSU5FR1JPVVAiLCJhdWQiOiJkaWFsb2d1cCIsImV4cCI6IjE3NjcwODMwNzIiLCJzaWduaW5nQ3JlZGVudGlhbHMiOiJVRDE0dFhyU1k3NlNzZkgxMGs3OVBkMjg4ZlVwdEpydkJ4OUgifQ.WjGrI7upYHGXzildQOGgHxpBVxl9bScx3ox32NGHBag
+20251230	09243679 : Réponse Jeun'Est GetSoldesBeneficiaire : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+Num PM : 0
+Solde : 400
+Montant dernière transaction : 0
+Numéro de dossier : C6562B6B0D
+20251230	09243679 : Test Jeun'Est : GetSoldeBeneficiaire = OK
+20251230	09243679 : Test Jeun'Est : DebitBeneficiaire
+20251230	09243731 : DebitBeneficiaire : Début
+20251230	09243731 : DebitBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09244234 : EPASSJEUNE => DebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09244234 : Test Jeun'Est : DebitBeneficiaire = OK
+20251230	09244234 : Test Jeun'Est : annuleDebit
+20251230	09244286 : 
+annuleDebit : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09245007 : Infos retournées lors de l'annulation : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+NumPM : 0
+Solde : 784800
+Montant dernière transaction : 400
+Numéro de dossier : C6562B6B0D
+20251230	09245007 : EPASSJEUNE => AnnuleDebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09245007 : Test Jeun'Est : annuleDebit = OK
+20251230	09245007 : Test Jeun'Est n° 36
+20251230	09245058 : Test Jeun'Est : GetSoldeBeneficiaire
+20251230	09245058 : GetSoldeBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09245058 : Appel Jeun'Est GetSoldesBeneficiaire : 
+NumSite : 1073
+NumCarte : WUDCKKS8J3
+NumPartenaire : 2429
+NumArticle :4FB02FB8-DB57-4C22-8B7A-D2F7F07F854D
+TokenID : gjYwc+9uihiWs9sOkImIf5bSH6SJR4mV6sVXQyu3UBMvIL07Rkgviz77DMASIo5y
+20251230	09245058 : Token créé Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSU5FR1JPVVAiLCJhdWQiOiJkaWFsb2d1cCIsImV4cCI6IjE3NjcwODMwOTAiLCJzaWduaW5nQ3JlZGVudGlhbHMiOiJVRDE0dFhyU1k3NlNzZkgxMGs3OVBkMjg4ZlVwdEpydkJ4OUgifQ.10BzNnlvZ140U1LFyvksQEyg18dEEU8mxkj6y7tg1Fc
+20251230	09245466 : Réponse Jeun'Est GetSoldesBeneficiaire : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+Num PM : 0
+Solde : 400
+Montant dernière transaction : 0
+Numéro de dossier : C6562B6B0D
+20251230	09245466 : Test Jeun'Est : GetSoldeBeneficiaire = OK
+20251230	09245466 : Test Jeun'Est : DebitBeneficiaire
+20251230	09245519 : DebitBeneficiaire : Début
+20251230	09245519 : DebitBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09245976 : EPASSJEUNE => DebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09245976 : Test Jeun'Est : DebitBeneficiaire = OK
+20251230	09245976 : Test Jeun'Est : annuleDebit
+20251230	09250027 : 
+annuleDebit : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09250450 : Infos retournées lors de l'annulation : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+NumPM : 0
+Solde : 784800
+Montant dernière transaction : 400
+Numéro de dossier : C6562B6B0D
+20251230	09250450 : EPASSJEUNE => AnnuleDebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09250450 : Test Jeun'Est : annuleDebit = OK
+20251230	09250450 : Test Jeun'Est n° 37
+20251230	09250502 : Test Jeun'Est : GetSoldeBeneficiaire
+20251230	09250502 : GetSoldeBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09250502 : Appel Jeun'Est GetSoldesBeneficiaire : 
+NumSite : 1073
+NumCarte : WUDCKKS8J3
+NumPartenaire : 2429
+NumArticle :4FB02FB8-DB57-4C22-8B7A-D2F7F07F854D
+TokenID : gjYwc+9uihiWs9sOkImIf5bSH6SJR4mV6sVXQyu3UBMvIL07Rkgviz77DMASIo5y
+20251230	09250502 : Token créé Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSU5FR1JPVVAiLCJhdWQiOiJkaWFsb2d1cCIsImV4cCI6IjE3NjcwODMxMDUiLCJzaWduaW5nQ3JlZGVudGlhbHMiOiJVRDE0dFhyU1k3NlNzZkgxMGs3OVBkMjg4ZlVwdEpydkJ4OUgifQ.MTgo52njbKWtGyxhh_iRvHAZDq47zJsCcup8qed6p3E
+20251230	09250938 : Réponse Jeun'Est GetSoldesBeneficiaire : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+Num PM : 0
+Solde : 400
+Montant dernière transaction : 0
+Numéro de dossier : C6562B6B0D
+20251230	09250938 : Test Jeun'Est : GetSoldeBeneficiaire = OK
+20251230	09250938 : Test Jeun'Est : DebitBeneficiaire
+20251230	09250990 : DebitBeneficiaire : Début
+20251230	09250990 : DebitBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09251434 : EPASSJEUNE => DebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09251434 : Test Jeun'Est : DebitBeneficiaire = OK
+20251230	09251434 : Test Jeun'Est : annuleDebit
+20251230	09251485 : 
+annuleDebit : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09251915 : Infos retournées lors de l'annulation : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+NumPM : 0
+Solde : 784800
+Montant dernière transaction : 400
+Numéro de dossier : C6562B6B0D
+20251230	09251915 : EPASSJEUNE => AnnuleDebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09251915 : Test Jeun'Est : annuleDebit = OK
+20251230	09251915 : Test Jeun'Est n° 38
+20251230	09251967 : Test Jeun'Est : GetSoldeBeneficiaire
+20251230	09251967 : GetSoldeBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09251967 : Appel Jeun'Est GetSoldesBeneficiaire : 
+NumSite : 1073
+NumCarte : WUDCKKS8J3
+NumPartenaire : 2429
+NumArticle :4FB02FB8-DB57-4C22-8B7A-D2F7F07F854D
+TokenID : gjYwc+9uihiWs9sOkImIf5bSH6SJR4mV6sVXQyu3UBMvIL07Rkgviz77DMASIo5y
+20251230	09251967 : Token créé Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSU5FR1JPVVAiLCJhdWQiOiJkaWFsb2d1cCIsImV4cCI6IjE3NjcwODMxMTkiLCJzaWduaW5nQ3JlZGVudGlhbHMiOiJVRDE0dFhyU1k3NlNzZkgxMGs3OVBkMjg4ZlVwdEpydkJ4OUgifQ.5ONagPaQcsGXVITmzhHrPzrL-CVF4wd76Ul1di4_J3E
+20251230	09252442 : Réponse Jeun'Est GetSoldesBeneficiaire : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+Num PM : 0
+Solde : 400
+Montant dernière transaction : 0
+Numéro de dossier : C6562B6B0D
+20251230	09252442 : Test Jeun'Est : GetSoldeBeneficiaire = OK
+20251230	09252443 : Test Jeun'Est : DebitBeneficiaire
+20251230	09252495 : DebitBeneficiaire : Début
+20251230	09252495 : DebitBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09252976 : EPASSJEUNE => DebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09252976 : Test Jeun'Est : DebitBeneficiaire = OK
+20251230	09252976 : Test Jeun'Est : annuleDebit
+20251230	09253028 : 
+annuleDebit : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09253451 : Infos retournées lors de l'annulation : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+NumPM : 0
+Solde : 784800
+Montant dernière transaction : 400
+Numéro de dossier : C6562B6B0D
+20251230	09253451 : EPASSJEUNE => AnnuleDebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09253451 : Test Jeun'Est : annuleDebit = OK
+20251230	09253451 : Test Jeun'Est n° 39
+20251230	09253504 : Test Jeun'Est : GetSoldeBeneficiaire
+20251230	09253504 : GetSoldeBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09253505 : Appel Jeun'Est GetSoldesBeneficiaire : 
+NumSite : 1073
+NumCarte : WUDCKKS8J3
+NumPartenaire : 2429
+NumArticle :4FB02FB8-DB57-4C22-8B7A-D2F7F07F854D
+TokenID : gjYwc+9uihiWs9sOkImIf5bSH6SJR4mV6sVXQyu3UBMvIL07Rkgviz77DMASIo5y
+20251230	09253505 : Token créé Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSU5FR1JPVVAiLCJhdWQiOiJkaWFsb2d1cCIsImV4cCI6IjE3NjcwODMxMzUiLCJzaWduaW5nQ3JlZGVudGlhbHMiOiJVRDE0dFhyU1k3NlNzZkgxMGs3OVBkMjg4ZlVwdEpydkJ4OUgifQ.D3ZTDY09P3UTMcy2Qho2-UjTq-9EuXDMNwW-d-971h4
+20251230	09253906 : Réponse Jeun'Est GetSoldesBeneficiaire : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+Num PM : 0
+Solde : 400
+Montant dernière transaction : 0
+Numéro de dossier : C6562B6B0D
+20251230	09253906 : Test Jeun'Est : GetSoldeBeneficiaire = OK
+20251230	09253906 : Test Jeun'Est : DebitBeneficiaire
+20251230	09253958 : DebitBeneficiaire : Début
+20251230	09253958 : DebitBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09254514 : EPASSJEUNE => DebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09254514 : Test Jeun'Est : DebitBeneficiaire = OK
+20251230	09254514 : Test Jeun'Est : annuleDebit
+20251230	09254566 : 
+annuleDebit : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09254957 : Infos retournées lors de l'annulation : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+NumPM : 0
+Solde : 784800
+Montant dernière transaction : 400
+Numéro de dossier : C6562B6B0D
+20251230	09254957 : EPASSJEUNE => AnnuleDebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09254957 : Test Jeun'Est : annuleDebit = OK
+20251230	09254957 : Test Jeun'Est n° 40
+20251230	09255009 : Test Jeun'Est : GetSoldeBeneficiaire
+20251230	09255009 : GetSoldeBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09255009 : Appel Jeun'Est GetSoldesBeneficiaire : 
+NumSite : 1073
+NumCarte : WUDCKKS8J3
+NumPartenaire : 2429
+NumArticle :4FB02FB8-DB57-4C22-8B7A-D2F7F07F854D
+TokenID : gjYwc+9uihiWs9sOkImIf5bSH6SJR4mV6sVXQyu3UBMvIL07Rkgviz77DMASIo5y
+20251230	09255009 : Token créé Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSU5FR1JPVVAiLCJhdWQiOiJkaWFsb2d1cCIsImV4cCI6IjE3NjcwODMxNTAiLCJzaWduaW5nQ3JlZGVudGlhbHMiOiJVRDE0dFhyU1k3NlNzZkgxMGs3OVBkMjg4ZlVwdEpydkJ4OUgifQ.DePqqL0DdOmz5ecFpkp5NIWRyKeWOuxZ-ID_jSa_aRQ
+20251230	09255405 : Réponse Jeun'Est GetSoldesBeneficiaire : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+Num PM : 0
+Solde : 400
+Montant dernière transaction : 0
+Numéro de dossier : C6562B6B0D
+20251230	09255405 : Test Jeun'Est : GetSoldeBeneficiaire = OK
+20251230	09255405 : Test Jeun'Est : DebitBeneficiaire
+20251230	09255459 : DebitBeneficiaire : Début
+20251230	09255459 : DebitBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09255937 : EPASSJEUNE => DebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09255937 : Test Jeun'Est : DebitBeneficiaire = OK
+20251230	09255937 : Test Jeun'Est : annuleDebit
+20251230	09255989 : 
+annuleDebit : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09260389 : Infos retournées lors de l'annulation : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+NumPM : 0
+Solde : 784800
+Montant dernière transaction : 400
+Numéro de dossier : C6562B6B0D
+20251230	09260389 : EPASSJEUNE => AnnuleDebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09260389 : Test Jeun'Est : annuleDebit = OK
+20251230	09260389 : Test Jeun'Est n° 41
+20251230	09260442 : Test Jeun'Est : GetSoldeBeneficiaire
+20251230	09260442 : GetSoldeBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09260442 : Appel Jeun'Est GetSoldesBeneficiaire : 
+NumSite : 1073
+NumCarte : WUDCKKS8J3
+NumPartenaire : 2429
+NumArticle :4FB02FB8-DB57-4C22-8B7A-D2F7F07F854D
+TokenID : gjYwc+9uihiWs9sOkImIf5bSH6SJR4mV6sVXQyu3UBMvIL07Rkgviz77DMASIo5y
+20251230	09260442 : Token créé Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSU5FR1JPVVAiLCJhdWQiOiJkaWFsb2d1cCIsImV4cCI6IjE3NjcwODMxNjQiLCJzaWduaW5nQ3JlZGVudGlhbHMiOiJVRDE0dFhyU1k3NlNzZkgxMGs3OVBkMjg4ZlVwdEpydkJ4OUgifQ.kzgmLDn2EKygNBlNfj3tNM8dH9xGL_k_X8P1gDPq53E
+20251230	09260861 : Réponse Jeun'Est GetSoldesBeneficiaire : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+Num PM : 0
+Solde : 400
+Montant dernière transaction : 0
+Numéro de dossier : C6562B6B0D
+20251230	09260861 : Test Jeun'Est : GetSoldeBeneficiaire = OK
+20251230	09260861 : Test Jeun'Est : DebitBeneficiaire
+20251230	09260914 : DebitBeneficiaire : Début
+20251230	09260914 : DebitBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09261362 : EPASSJEUNE => DebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09261362 : Test Jeun'Est : DebitBeneficiaire = OK
+20251230	09261362 : Test Jeun'Est : annuleDebit
+20251230	09261415 : 
+annuleDebit : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09261828 : Infos retournées lors de l'annulation : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+NumPM : 0
+Solde : 784800
+Montant dernière transaction : 400
+Numéro de dossier : C6562B6B0D
+20251230	09261828 : EPASSJEUNE => AnnuleDebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09261828 : Test Jeun'Est : annuleDebit = OK
+20251230	09261828 : Test Jeun'Est n° 42
+20251230	09261881 : Test Jeun'Est : GetSoldeBeneficiaire
+20251230	09261881 : GetSoldeBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09261881 : Appel Jeun'Est GetSoldesBeneficiaire : 
+NumSite : 1073
+NumCarte : WUDCKKS8J3
+NumPartenaire : 2429
+NumArticle :4FB02FB8-DB57-4C22-8B7A-D2F7F07F854D
+TokenID : gjYwc+9uihiWs9sOkImIf5bSH6SJR4mV6sVXQyu3UBMvIL07Rkgviz77DMASIo5y
+20251230	09261881 : Token créé Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSU5FR1JPVVAiLCJhdWQiOiJkaWFsb2d1cCIsImV4cCI6IjE3NjcwODMxNzgiLCJzaWduaW5nQ3JlZGVudGlhbHMiOiJVRDE0dFhyU1k3NlNzZkgxMGs3OVBkMjg4ZlVwdEpydkJ4OUgifQ.PG7RzNAqq-dm1MIkQS9OMOoqGNxE9OyMIqadDugFONk
+20251230	09262275 : Réponse Jeun'Est GetSoldesBeneficiaire : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+Num PM : 0
+Solde : 400
+Montant dernière transaction : 0
+Numéro de dossier : C6562B6B0D
+20251230	09262275 : Test Jeun'Est : GetSoldeBeneficiaire = OK
+20251230	09262275 : Test Jeun'Est : DebitBeneficiaire
+20251230	09262328 : DebitBeneficiaire : Début
+20251230	09262328 : DebitBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09262749 : EPASSJEUNE => DebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09262749 : Test Jeun'Est : DebitBeneficiaire = OK
+20251230	09262749 : Test Jeun'Est : annuleDebit
+20251230	09262802 : 
+annuleDebit : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09263208 : Infos retournées lors de l'annulation : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+NumPM : 0
+Solde : 784800
+Montant dernière transaction : 400
+Numéro de dossier : C6562B6B0D
+20251230	09263208 : EPASSJEUNE => AnnuleDebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09263208 : Test Jeun'Est : annuleDebit = OK
+20251230	09263208 : Test Jeun'Est n° 43
+20251230	09263259 : Test Jeun'Est : GetSoldeBeneficiaire
+20251230	09263259 : GetSoldeBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09263259 : Appel Jeun'Est GetSoldesBeneficiaire : 
+NumSite : 1073
+NumCarte : WUDCKKS8J3
+NumPartenaire : 2429
+NumArticle :4FB02FB8-DB57-4C22-8B7A-D2F7F07F854D
+TokenID : gjYwc+9uihiWs9sOkImIf5bSH6SJR4mV6sVXQyu3UBMvIL07Rkgviz77DMASIo5y
+20251230	09263259 : Token créé Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSU5FR1JPVVAiLCJhdWQiOiJkaWFsb2d1cCIsImV4cCI6IjE3NjcwODMxOTIiLCJzaWduaW5nQ3JlZGVudGlhbHMiOiJVRDE0dFhyU1k3NlNzZkgxMGs3OVBkMjg4ZlVwdEpydkJ4OUgifQ.by4njjgX2_cSOiLOtvAFdenPsChamgIpdJ5VZIIEECQ
+20251230	09263675 : Réponse Jeun'Est GetSoldesBeneficiaire : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+Num PM : 0
+Solde : 400
+Montant dernière transaction : 0
+Numéro de dossier : C6562B6B0D
+20251230	09263675 : Test Jeun'Est : GetSoldeBeneficiaire = OK
+20251230	09263675 : Test Jeun'Est : DebitBeneficiaire
+20251230	09263729 : DebitBeneficiaire : Début
+20251230	09263729 : DebitBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09264199 : EPASSJEUNE => DebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09264199 : Test Jeun'Est : DebitBeneficiaire = OK
+20251230	09264199 : Test Jeun'Est : annuleDebit
+20251230	09264252 : 
+annuleDebit : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09264651 : Infos retournées lors de l'annulation : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+NumPM : 0
+Solde : 784800
+Montant dernière transaction : 400
+Numéro de dossier : C6562B6B0D
+20251230	09264651 : EPASSJEUNE => AnnuleDebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09264651 : Test Jeun'Est : annuleDebit = OK
+20251230	09264651 : Test Jeun'Est n° 44
+20251230	09264703 : Test Jeun'Est : GetSoldeBeneficiaire
+20251230	09264704 : GetSoldeBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09264704 : Appel Jeun'Est GetSoldesBeneficiaire : 
+NumSite : 1073
+NumCarte : WUDCKKS8J3
+NumPartenaire : 2429
+NumArticle :4FB02FB8-DB57-4C22-8B7A-D2F7F07F854D
+TokenID : gjYwc+9uihiWs9sOkImIf5bSH6SJR4mV6sVXQyu3UBMvIL07Rkgviz77DMASIo5y
+20251230	09264704 : Token créé Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSU5FR1JPVVAiLCJhdWQiOiJkaWFsb2d1cCIsImV4cCI6IjE3NjcwODMyMDciLCJzaWduaW5nQ3JlZGVudGlhbHMiOiJVRDE0dFhyU1k3NlNzZkgxMGs3OVBkMjg4ZlVwdEpydkJ4OUgifQ.JQZjtbSwetJ2O-Xy08HzPVS3eqB5F36g7eqeM31Z7Hc
+20251230	09265092 : Réponse Jeun'Est GetSoldesBeneficiaire : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+Num PM : 0
+Solde : 400
+Montant dernière transaction : 0
+Numéro de dossier : C6562B6B0D
+20251230	09265092 : Test Jeun'Est : GetSoldeBeneficiaire = OK
+20251230	09265092 : Test Jeun'Est : DebitBeneficiaire
+20251230	09265145 : DebitBeneficiaire : Début
+20251230	09265145 : DebitBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09265582 : EPASSJEUNE => DebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09265582 : Test Jeun'Est : DebitBeneficiaire = OK
+20251230	09265582 : Test Jeun'Est : annuleDebit
+20251230	09265635 : 
+annuleDebit : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09270058 : Infos retournées lors de l'annulation : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+NumPM : 0
+Solde : 784800
+Montant dernière transaction : 400
+Numéro de dossier : C6562B6B0D
+20251230	09270058 : EPASSJEUNE => AnnuleDebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09270058 : Test Jeun'Est : annuleDebit = OK
+20251230	09270058 : Test Jeun'Est n° 45
+20251230	09270111 : Test Jeun'Est : GetSoldeBeneficiaire
+20251230	09270111 : GetSoldeBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09270111 : Appel Jeun'Est GetSoldesBeneficiaire : 
+NumSite : 1073
+NumCarte : WUDCKKS8J3
+NumPartenaire : 2429
+NumArticle :4FB02FB8-DB57-4C22-8B7A-D2F7F07F854D
+TokenID : gjYwc+9uihiWs9sOkImIf5bSH6SJR4mV6sVXQyu3UBMvIL07Rkgviz77DMASIo5y
+20251230	09270112 : Token créé Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSU5FR1JPVVAiLCJhdWQiOiJkaWFsb2d1cCIsImV4cCI6IjE3NjcwODMyMjEiLCJzaWduaW5nQ3JlZGVudGlhbHMiOiJVRDE0dFhyU1k3NlNzZkgxMGs3OVBkMjg4ZlVwdEpydkJ4OUgifQ.6h7Li7cw0xf0vgvsLgLlYNcFv6LjBf95XpnajlaYWoo
+20251230	09270512 : Réponse Jeun'Est GetSoldesBeneficiaire : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+Num PM : 0
+Solde : 400
+Montant dernière transaction : 0
+Numéro de dossier : C6562B6B0D
+20251230	09270512 : Test Jeun'Est : GetSoldeBeneficiaire = OK
+20251230	09270512 : Test Jeun'Est : DebitBeneficiaire
+20251230	09270565 : DebitBeneficiaire : Début
+20251230	09270565 : DebitBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09271008 : EPASSJEUNE => DebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09271008 : Test Jeun'Est : DebitBeneficiaire = OK
+20251230	09271008 : Test Jeun'Est : annuleDebit
+20251230	09271060 : 
+annuleDebit : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09271472 : Infos retournées lors de l'annulation : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+NumPM : 0
+Solde : 784800
+Montant dernière transaction : 400
+Numéro de dossier : C6562B6B0D
+20251230	09271472 : EPASSJEUNE => AnnuleDebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09271472 : Test Jeun'Est : annuleDebit = OK
+20251230	09271472 : Test Jeun'Est n° 46
+20251230	09271525 : Test Jeun'Est : GetSoldeBeneficiaire
+20251230	09271525 : GetSoldeBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09271525 : Appel Jeun'Est GetSoldesBeneficiaire : 
+NumSite : 1073
+NumCarte : WUDCKKS8J3
+NumPartenaire : 2429
+NumArticle :4FB02FB8-DB57-4C22-8B7A-D2F7F07F854D
+TokenID : gjYwc+9uihiWs9sOkImIf5bSH6SJR4mV6sVXQyu3UBMvIL07Rkgviz77DMASIo5y
+20251230	09271525 : Token créé Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSU5FR1JPVVAiLCJhdWQiOiJkaWFsb2d1cCIsImV4cCI6IjE3NjcwODMyMzUiLCJzaWduaW5nQ3JlZGVudGlhbHMiOiJVRDE0dFhyU1k3NlNzZkgxMGs3OVBkMjg4ZlVwdEpydkJ4OUgifQ.-dNPR__L8pziDCKfQIqG_WVuwi-KXsWFdUjzGnBjN6k
+20251230	09271964 : Réponse Jeun'Est GetSoldesBeneficiaire : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+Num PM : 0
+Solde : 400
+Montant dernière transaction : 0
+Numéro de dossier : C6562B6B0D
+20251230	09271964 : Test Jeun'Est : GetSoldeBeneficiaire = OK
+20251230	09271965 : Test Jeun'Est : DebitBeneficiaire
+20251230	09272017 : DebitBeneficiaire : Début
+20251230	09272018 : DebitBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09272483 : EPASSJEUNE => DebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09272483 : Test Jeun'Est : DebitBeneficiaire = OK
+20251230	09272483 : Test Jeun'Est : annuleDebit
+20251230	09272534 : 
+annuleDebit : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09272937 : Infos retournées lors de l'annulation : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+NumPM : 0
+Solde : 784800
+Montant dernière transaction : 400
+Numéro de dossier : C6562B6B0D
+20251230	09272937 : EPASSJEUNE => AnnuleDebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09272937 : Test Jeun'Est : annuleDebit = OK
+20251230	09272937 : Test Jeun'Est n° 47
+20251230	09272989 : Test Jeun'Est : GetSoldeBeneficiaire
+20251230	09272989 : GetSoldeBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09272989 : Appel Jeun'Est GetSoldesBeneficiaire : 
+NumSite : 1073
+NumCarte : WUDCKKS8J3
+NumPartenaire : 2429
+NumArticle :4FB02FB8-DB57-4C22-8B7A-D2F7F07F854D
+TokenID : gjYwc+9uihiWs9sOkImIf5bSH6SJR4mV6sVXQyu3UBMvIL07Rkgviz77DMASIo5y
+20251230	09272989 : Token créé Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSU5FR1JPVVAiLCJhdWQiOiJkaWFsb2d1cCIsImV4cCI6IjE3NjcwODMyNDkiLCJzaWduaW5nQ3JlZGVudGlhbHMiOiJVRDE0dFhyU1k3NlNzZkgxMGs3OVBkMjg4ZlVwdEpydkJ4OUgifQ._1bjqekuWGZGZTsj4HgaaLLuELmhFuY1FotE9VNffmg
+20251230	09273385 : Réponse Jeun'Est GetSoldesBeneficiaire : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+Num PM : 0
+Solde : 400
+Montant dernière transaction : 0
+Numéro de dossier : C6562B6B0D
+20251230	09273385 : Test Jeun'Est : GetSoldeBeneficiaire = OK
+20251230	09273385 : Test Jeun'Est : DebitBeneficiaire
+20251230	09273439 : DebitBeneficiaire : Début
+20251230	09273439 : DebitBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09273881 : EPASSJEUNE => DebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09273881 : Test Jeun'Est : DebitBeneficiaire = OK
+20251230	09273881 : Test Jeun'Est : annuleDebit
+20251230	09273934 : 
+annuleDebit : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09274368 : Infos retournées lors de l'annulation : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+NumPM : 0
+Solde : 784800
+Montant dernière transaction : 400
+Numéro de dossier : C6562B6B0D
+20251230	09274368 : EPASSJEUNE => AnnuleDebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09274368 : Test Jeun'Est : annuleDebit = OK
+20251230	09274368 : Test Jeun'Est n° 48
+20251230	09274420 : Test Jeun'Est : GetSoldeBeneficiaire
+20251230	09274420 : GetSoldeBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09274420 : Appel Jeun'Est GetSoldesBeneficiaire : 
+NumSite : 1073
+NumCarte : WUDCKKS8J3
+NumPartenaire : 2429
+NumArticle :4FB02FB8-DB57-4C22-8B7A-D2F7F07F854D
+TokenID : gjYwc+9uihiWs9sOkImIf5bSH6SJR4mV6sVXQyu3UBMvIL07Rkgviz77DMASIo5y
+20251230	09274420 : Token créé Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSU5FR1JPVVAiLCJhdWQiOiJkaWFsb2d1cCIsImV4cCI6IjE3NjcwODMyNjQiLCJzaWduaW5nQ3JlZGVudGlhbHMiOiJVRDE0dFhyU1k3NlNzZkgxMGs3OVBkMjg4ZlVwdEpydkJ4OUgifQ.DYyVMamTyGFUTCgrPpCAJ3T4OQx6Q-cRE10v-qYq2Vo
+20251230	09274827 : Réponse Jeun'Est GetSoldesBeneficiaire : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+Num PM : 0
+Solde : 400
+Montant dernière transaction : 0
+Numéro de dossier : C6562B6B0D
+20251230	09274827 : Test Jeun'Est : GetSoldeBeneficiaire = OK
+20251230	09274827 : Test Jeun'Est : DebitBeneficiaire
+20251230	09274880 : DebitBeneficiaire : Début
+20251230	09274880 : DebitBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09275314 : EPASSJEUNE => DebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09275314 : Test Jeun'Est : DebitBeneficiaire = OK
+20251230	09275314 : Test Jeun'Est : annuleDebit
+20251230	09275368 : 
+annuleDebit : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09275959 : Infos retournées lors de l'annulation : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+NumPM : 0
+Solde : 784800
+Montant dernière transaction : 400
+Numéro de dossier : C6562B6B0D
+20251230	09275959 : EPASSJEUNE => AnnuleDebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09275959 : Test Jeun'Est : annuleDebit = OK
+20251230	09275959 : Test Jeun'Est n° 49
+20251230	09280013 : Test Jeun'Est : GetSoldeBeneficiaire
+20251230	09280013 : GetSoldeBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09280013 : Appel Jeun'Est GetSoldesBeneficiaire : 
+NumSite : 1073
+NumCarte : WUDCKKS8J3
+NumPartenaire : 2429
+NumArticle :4FB02FB8-DB57-4C22-8B7A-D2F7F07F854D
+TokenID : gjYwc+9uihiWs9sOkImIf5bSH6SJR4mV6sVXQyu3UBMvIL07Rkgviz77DMASIo5y
+20251230	09280013 : Token créé Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSU5FR1JPVVAiLCJhdWQiOiJkaWFsb2d1cCIsImV4cCI6IjE3NjcwODMyODAiLCJzaWduaW5nQ3JlZGVudGlhbHMiOiJVRDE0dFhyU1k3NlNzZkgxMGs3OVBkMjg4ZlVwdEpydkJ4OUgifQ.jfKH_5ccT_4yDqTLhuaqUkaU-VeXest-zwzabSkm6Nc
+20251230	09280413 : Réponse Jeun'Est GetSoldesBeneficiaire : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+Num PM : 0
+Solde : 400
+Montant dernière transaction : 0
+Numéro de dossier : C6562B6B0D
+20251230	09280413 : Test Jeun'Est : GetSoldeBeneficiaire = OK
+20251230	09280413 : Test Jeun'Est : DebitBeneficiaire
+20251230	09280466 : DebitBeneficiaire : Début
+20251230	09280466 : DebitBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09280918 : EPASSJEUNE => DebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09280918 : Test Jeun'Est : DebitBeneficiaire = OK
+20251230	09280918 : Test Jeun'Est : annuleDebit
+20251230	09280971 : 
+annuleDebit : URL = https://www.memberz.net/jeunest/soap/transactions
+20251230	09281376 : Infos retournées lors de l'annulation : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+NumPM : 0
+Solde : 784800
+Montant dernière transaction : 400
+Numéro de dossier : C6562B6B0D
+20251230	09281376 : EPASSJEUNE => AnnuleDebitBeneficiaire : WUDCKKS8J3 ; 20251230091436
+20251230	09281376 : Test Jeun'Est : annuleDebit = OK
+20251230	09281376 : Test Jeun'Est n° 50

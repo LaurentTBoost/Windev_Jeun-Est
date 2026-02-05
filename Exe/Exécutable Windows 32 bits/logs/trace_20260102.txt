@@ -1,0 +1,80 @@
+20260102	14174810 : Test Jeun'Est : GetSoldeBeneficiaire
+20260102	14175087 : GetSoldeBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20260102	14175087 : Appel Jeun'Est GetSoldesBeneficiaire : 
+NumSite : 1073
+NumCarte : WUDCKKS8J3
+NumPartenaire : 2429
+NumArticle :4
+TokenID : K5fhge2eQ/1lobmyZNhMJMdGDmcXwHwHoUpfOP1iqxlB99BvuAXKewtleUCVTCpD
+20260102	14175087 : Token créé Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSU5FR1JPVVAiLCJhdWQiOiJkaWFsb2d1cCIsImV4cCI6IjE3NjczNTk4NzAiLCJzaWduaW5nQ3JlZGVudGlhbHMiOiJVRDE0dFhyU1k3NlNzZkgxMGs3OVBkMjg4ZlVwdEpydkJ4OUgifQ.hqCPP1VGowIjQ2S-RztV5Cvv_7OJAnWpQZMr-sElma8
+20260102	14211939 : EPASS Code erreur brut: 40066
+20260102	14211939 : EPASS Erreur complète: 'Carte non valide (Code :  'EXTCHEQ009') [HTTP: 40066]' - ErreurInfo(errComplet): Appel WL :
+Traitement de 'Méthode GetSoldeBeneficiaire' (CEPassJeune.GetSoldeBeneficiaire), ligne 39
+
+Que s'est-il passé ?
+Le service a renvoyé l'erreur suivante : 
+Raison : Le code article est invalide.
+Code : 'EXTCHEQ009'
+
+Code erreur : 40066
+Niveau : erreur non fatale
+
+Module : wd290xml.dll (01A290089j - 29.0.269.0)
+Informations supplémentaires :
+EIT_PILEWL :
+Méthode GetSoldeBeneficiaire (CEPassJeune.GetSoldeBeneficiaire), ligne 39
+Clic sur BTN_JEUNEST (FEN_Accueil.BTN_JEUNEST), ligne 4
+EIT_DATEHEURE : 02/01/2026 14:20:03
+EIT_TYPE_WDFILE : <4>
+EIT_IDCODE : <458752>
+20260102	14230520 : Test Jeun'Est : GetSoldeBeneficiaire
+20260102	14230741 : GetSoldeBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20260102	14230741 : Appel Jeun'Est GetSoldesBeneficiaire : 
+NumSite : 1073
+NumCarte : WUDCKKS8J3
+NumPartenaire : 2429
+NumArticle :4
+TokenID : 9Bg5JRTQvHaOvHbw2Jqu9RIYdLAscIsbgmOkO4pkHHrWqni6xmt290vI6RqxndqY
+20260102	14230741 : Token créé Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSU5FR1JPVVAiLCJhdWQiOiJkaWFsb2d1cCIsImV4cCI6IjE3NjczNjAxODciLCJzaWduaW5nQ3JlZGVudGlhbHMiOiJVRDE0dFhyU1k3NlNzZkgxMGs3OVBkMjg4ZlVwdEpydkJ4OUgifQ.6kLO69k4GTtDYlXdJi9gk7DYiiG80PFP7dF7gc6oo8A
+20260102	14263166 : Test Jeun'Est : GetSoldeBeneficiaire
+20260102	14263449 : GetSoldeBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20260102	14263451 : Appel Jeun'Est GetSoldesBeneficiaire : 
+NumSite : 1073
+NumCarte : WUDCKKS8J3
+NumPartenaire : 2429
+NumArticle :4FB02FB8-DB57-4C22-8B7A-D2F7F07F854D
+TokenID : WYHkHxdaZO2mMdU+OmNcwPBpkOdQHSmrv7FzYyEWaWH6cbhnI7eWeU8CTsOHu5HX
+20260102	14263451 : Token créé Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSU5FR1JPVVAiLCJhdWQiOiJkaWFsb2d1cCIsImV4cCI6IjE3NjczNjAzOTQiLCJzaWduaW5nQ3JlZGVudGlhbHMiOiJVRDE0dFhyU1k3NlNzZkgxMGs3OVBkMjg4ZlVwdEpydkJ4OUgifQ.yzdw4Op7O6C6smmpEua7FWvnQwYbryjdWOH344KnAC0
+20260102	14374471 : Réponse Jeun'Est GetSoldesBeneficiaire : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+Num PM : 0
+Solde : 400
+Montant dernière transaction : 0
+Numéro de dossier : C6562B6B0D
+20260102	14374471 : Test Jeun'Est : GetSoldeBeneficiaire = OK
+20260102	14374471 : Test Jeun'Est : DebitBeneficiaire
+20260102	14374525 : DebitBeneficiaire : Début
+20260102	14374525 : DebitBeneficiaire : URL = https://www.memberz.net/jeunest/soap/transactions
+20260102	14474582 : Réponse Jeun'Est DebitBeneficiaire : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+Num PM : 0
+Solde : 784000
+Montant dernière transaction : 400
+Numéro de dossier : C6562B6B0D
+20260102	14474582 : EPASSJEUNE => DebitBeneficiaire : WUDCKKS8J3 ; 20260102142631
+20260102	14474582 : Test Jeun'Est : DebitBeneficiaire = OK
+20260102	14474582 : Test Jeun'Est : annuleDebit
+20260102	14474634 : 
+annuleDebit : URL = https://www.memberz.net/jeunest/soap/transactions
+20260102	14475062 : Réponse Jeun'Est annuleDebit : 
+Nom : TEST
+Prénom : BENEFICIAIRE TEST
+NumPM : 0
+Solde : 784400
+Montant dernière transaction : 400
+Numéro de dossier : C6562B6B0D
+20260102	14475062 : EPASSJEUNE => AnnuleDebitBeneficiaire : WUDCKKS8J3 ; 20260102142631
+20260102	14475062 : Test Jeun'Est : annuleDebit = OK
+20260102	14475062 : Test Jeun'Est n° 1

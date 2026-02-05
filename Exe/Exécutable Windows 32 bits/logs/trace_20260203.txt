@@ -1,0 +1,8 @@
+20260203	10274753 : CMPJE Informations Jeun'Est : 
+- Url : https://www.memberz.net/jeunest/soap/transactions
+- Numéro de site : 1073
+- Id Individu : 2429
+- Type Individu : PARTENAIRE
+- Code Article : 4FB02FB8-DB57-4C22-8B7A-D2F7F07F854D
+- Montant Impose : 400
+20260203	10275165 : Test Jeun'Est : GetSoldeBeneficiaire
